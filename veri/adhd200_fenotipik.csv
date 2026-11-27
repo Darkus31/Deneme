@@ -1,0 +1,936 @@
+participant_id,site,age,gender,handedness,verbal_iq,performance_iq,full4_iq,adhd_index,inattentive,hyper_impulsive,dx,dx_code
+2371032,KKI,10.73,0.0,1.0,121.0,119.0,122.0,47.0,55.0,43.0,Typically Developing Children,0
+2026113,KKI,12.99,0.0,1.0,122.0,108.0,106.0,90.0,89.0,78.0,ADHD-Combined,1
+3434578,KKI,8.12,0.0,1.0,85.0,98.0,89.0,42.0,42.0,43.0,Typically Developing Children,0
+8628223,KKI,10.81,0.0,1.0,85.0,86.0,97.0,42.0,49.0,49.0,Typically Developing Children,0
+1623716,KKI,12.65,0.0,1.0,89.0,88.0,89.0,87.0,90.0,90.0,ADHD-Combined,1
+1594156,KKI,12.87,1.0,1.0,124.0,104.0,108.0,54.0,55.0,57.0,Typically Developing Children,0
+2930625,KKI,9.97,1.0,1.0,91.0,127.0,106.0,40.0,40.0,50.0,Typically Developing Children,0
+3154996,KKI,11.65,1.0,1.0,93.0,98.0,88.0,64.0,74.0,58.0,ADHD-Inattentive,3
+3160561,KKI,11.95,1.0,1.0,93.0,108.0,99.0,71.0,62.0,70.0,ADHD-Combined,1
+4275075,KKI,10.5,0.0,1.0,93.0,100.0,94.0,87.0,75.0,69.0,ADHD-Inattentive,3
+2917777,KKI,12.66,1.0,1.0,95.0,104.0,100.0,,,,Typically Developing Children,0
+2558999,KKI,8.87,1.0,1.0,130.0,108.0,120.0,40.0,40.0,43.0,Typically Developing Children,0
+2740232,KKI,11.09,1.0,1.0,99.0,102.0,85.0,42.0,43.0,48.0,Typically Developing Children,0
+1018959,KKI,12.36,0.0,1.0,121.0,100.0,110.0,44.0,47.0,44.0,Typically Developing Children,0
+2572285,KKI,8.33,1.0,1.0,96.0,119.0,106.0,46.0,48.0,43.0,Typically Developing Children,0
+1962503,KKI,8.67,0.0,-1.0,102.0,110.0,115.0,48.0,48.0,49.0,Typically Developing Children,0
+1842819,KKI,10.09,1.0,1.0,110.0,92.0,105.0,50.0,52.0,44.0,Typically Developing Children,0
+1873761,KKI,10.36,0.0,1.0,138.0,108.0,126.0,90.0,90.0,90.0,ADHD-Combined,1
+3103809,KKI,9.3,1.0,1.0,104.0,92.0,102.0,41.0,43.0,48.0,Typically Developing Children,0
+3699991,KKI,12.77,1.0,1.0,104.0,102.0,98.0,42.0,41.0,43.0,Typically Developing Children,0
+1535233,KKI,9.64,1.0,-1.0,136.0,96.0,120.0,42.0,41.0,43.0,Typically Developing Children,0
+4154182,KKI,9.75,0.0,1.0,106.0,123.0,111.0,49.0,42.0,46.0,Typically Developing Children,0
+6453038,KKI,8.72,0.0,1.0,106.0,106.0,108.0,62.0,65.0,61.0,ADHD-Combined,1
+3486975,KKI,11.73,0.0,1.0,108.0,121.0,117.0,42.0,42.0,43.0,Typically Developing Children,0
+3912996,KKI,9.79,0.0,1.0,108.0,110.0,109.0,49.0,53.0,43.0,Typically Developing Children,0
+1686265,KKI,8.02,1.0,-1.0,112.0,119.0,108.0,50.0,51.0,43.0,Typically Developing Children,0
+2014113,KKI,10.35,1.0,1.0,108.0,106.0,102.0,60.0,65.0,66.0,ADHD-Combined,1
+1996183,KKI,11.04,1.0,1.0,116.0,123.0,112.0,77.0,76.0,66.0,ADHD-Inattentive,3
+7129258,KKI,9.73,1.0,1.0,110.0,108.0,112.0,42.0,40.0,44.0,Typically Developing Children,0
+1779922,KKI,10.84,1.0,1.0,116.0,137.0,124.0,43.0,41.0,48.0,Typically Developing Children,0
+3310328,KKI,9.97,1.0,1.0,110.0,123.0,113.0,64.0,61.0,68.0,ADHD-Hyperactive/Impulsive,2
+2618929,KKI,10.09,1.0,1.0,104.0,100.0,96.0,41.0,40.0,43.0,Typically Developing Children,0
+1652369,KKI,10.6,0.0,-1.0,112.0,106.0,115.0,42.0,47.0,46.0,Typically Developing Children,0
+4104523,KKI,12.43,1.0,1.0,112.0,98.0,101.0,42.0,43.0,45.0,Typically Developing Children,0
+8083695,KKI,8.62,1.0,1.0,112.0,125.0,121.0,42.0,48.0,41.0,Typically Developing Children,0
+6346605,KKI,10.69,1.0,1.0,112.0,110.0,104.0,49.0,53.0,48.0,Typically Developing Children,0
+9922944,KKI,10.3,1.0,1.0,112.0,110.0,109.0,49.0,50.0,54.0,Typically Developing Children,0
+1638334,KKI,10.44,0.0,1.0,87.0,104.0,98.0,52.0,51.0,43.0,Typically Developing Children,0
+1692275,KKI,10.78,0.0,1.0,108.0,119.0,105.0,42.0,42.0,43.0,Typically Developing Children,0
+2641332,KKI,10.38,0.0,1.0,114.0,92.0,95.0,42.0,42.0,43.0,Typically Developing Children,0
+8263351,KKI,8.34,1.0,1.0,114.0,106.0,107.0,54.0,51.0,48.0,Typically Developing Children,0
+3884955,KKI,11.84,1.0,1.0,119.0,123.0,134.0,40.0,41.0,46.0,Typically Developing Children,0
+2344857,KKI,8.92,0.0,1.0,119.0,108.0,119.0,45.0,44.0,47.0,Typically Developing Children,0
+2822304,KKI,9.62,0.0,1.0,119.0,98.0,111.0,50.0,44.0,60.0,Typically Developing Children,0
+8658218,KKI,9.75,1.0,1.0,119.0,115.0,114.0,56.0,55.0,52.0,Typically Developing Children,0
+3119327,KKI,10.15,1.0,-1.0,119.0,125.0,119.0,67.0,64.0,60.0,ADHD-Inattentive,3
+2299519,KKI,11.89,1.0,1.0,110.0,79.0,86.0,69.0,67.0,76.0,ADHD-Combined,1
+3813783,KKI,10.55,0.0,1.0,121.0,131.0,132.0,42.0,42.0,46.0,Typically Developing Children,0
+2640795,KKI,12.47,1.0,1.0,136.0,108.0,119.0,44.0,43.0,54.0,Typically Developing Children,0
+4601682,KKI,11.02,0.0,1.0,121.0,108.0,115.0,44.0,42.0,49.0,Typically Developing Children,0
+3972472,KKI,9.12,0.0,1.0,121.0,94.0,109.0,55.0,57.0,51.0,Typically Developing Children,0
+2018106,KKI,11.66,1.0,1.0,108.0,110.0,114.0,53.0,55.0,52.0,Typically Developing Children,0
+2104012,KKI,9.62,1.0,-1.0,116.0,123.0,115.0,42.0,43.0,44.0,Typically Developing Children,0
+5216908,KKI,10.82,1.0,1.0,124.0,79.0,98.0,46.0,49.0,46.0,Typically Developing Children,0
+1019436,KKI,12.98,1.0,1.0,99.0,115.0,103.0,71.0,60.0,66.0,ADHD-Inattentive,3
+8432725,KKI,11.51,0.0,1.0,126.0,102.0,116.0,,,,Typically Developing Children,0
+1043241,KKI,9.12,1.0,1.0,124.0,108.0,122.0,40.0,40.0,43.0,Typically Developing Children,0
+2554127,KKI,9.02,1.0,1.0,138.0,121.0,120.0,46.0,41.0,47.0,Typically Developing Children,0
+3713230,KKI,11.67,0.0,1.0,132.0,106.0,119.0,44.0,42.0,54.0,Typically Developing Children,0
+3902469,KKI,10.64,1.0,1.0,132.0,112.0,124.0,50.0,53.0,50.0,Typically Developing Children,0
+3972956,KKI,10.12,1.0,1.0,134.0,127.0,131.0,41.0,41.0,43.0,Typically Developing Children,0
+7415617,KKI,10.9,1.0,1.0,134.0,106.0,117.0,43.0,45.0,43.0,Typically Developing Children,0
+3519022,KKI,8.1,0.0,1.0,134.0,129.0,134.0,84.0,88.0,75.0,ADHD-Combined,1
+1266183,KKI,9.67,0.0,1.0,128.0,106.0,120.0,47.0,44.0,43.0,Typically Developing Children,0
+1846346,KKI,8.91,0.0,1.0,100.0,106.0,109.0,42.0,42.0,43.0,Typically Developing Children,0
+2768273,KKI,9.24,0.0,1.0,140.0,112.0,122.0,48.0,51.0,43.0,Typically Developing Children,0
+3917422,KKI,8.19,1.0,1.0,142.0,119.0,126.0,62.0,60.0,61.0,ADHD-Combined,1
+4362730,KKI,8.99,0.0,1.0,146.0,106.0,121.0,77.0,80.0,83.0,ADHD-Combined,1
+8337695,KKI,8.8,1.0,1.0,93.0,112.0,94.0,71.0,74.0,82.0,ADHD-Combined,1
+3611827,KKI,9.08,1.0,-1.0,95.0,106.0,89.0,62.0,64.0,56.0,ADHD-Combined,1
+1541812,KKI,8.45,0.0,1.0,106.0,135.0,122.0,79.0,90.0,83.0,ADHD-Combined,1
+2601925,KKI,9.58,1.0,1.0,100.0,106.0,99.0,,,,Typically Developing Children,0
+7774305,KKI,11.22,0.0,1.0,104.0,92.0,108.0,42.0,42.0,43.0,Typically Developing Children,0
+2138826,KKI,8.46,0.0,1.0,124.0,106.0,119.0,42.0,42.0,43.0,Typically Developing Children,0
+3170319,KKI,9.52,0.0,1.0,112.0,125.0,122.0,67.0,73.0,69.0,ADHD-Combined,1
+1988015,KKI,11.17,1.0,1.0,100.0,108.0,99.0,46.0,44.0,50.0,Typically Developing Children,0
+1735881,KKI,9.39,0.0,0.0,114.0,102.0,116.0,49.0,47.0,54.0,Typically Developing Children,0
+2081148,KKI,9.43,0.0,1.0,81.0,98.0,88.0,79.0,75.0,83.0,ADHD-Combined,1
+2360428,KKI,8.56,1.0,1.0,119.0,102.0,113.0,43.0,43.0,59.0,Typically Developing Children,0
+2903997,KKI,11.91,0.0,1.0,121.0,121.0,126.0,44.0,49.0,43.0,Typically Developing Children,0
+2703289,KKI,11.1,1.0,1.0,124.0,117.0,109.0,41.0,40.0,43.0,Typically Developing Children,0
+1577042,KKI,9.06,1.0,1.0,100.0,90.0,90.0,78.0,73.0,89.0,ADHD-Combined,1
+2621228,KKI,8.98,0.0,1.0,112.0,110.0,116.0,46.0,48.0,45.0,Typically Developing Children,0
+21002,NYU,11.72,1.0,1.0,105.0,89.0,97.0,70.0,70.0,56.0,ADHD-Combined,1
+21003,NYU,9.11,0.0,0.18,111.0,119.0,117.0,87.0,77.0,90.0,ADHD-Inattentive,3
+21005,NYU,11.03,1.0,0.44,105.0,107.0,107.0,42.0,41.0,43.0,Typically Developing Children,0
+21006,NYU,9.81,1.0,0.5,106.0,108.0,108.0,73.0,71.0,76.0,ADHD-Combined,1
+21007,NYU,10.52,1.0,0.91,102.0,119.0,111.0,45.0,46.0,45.0,Typically Developing Children,0
+21008,NYU,11.28,1.0,0.15,,,,68.0,72.0,56.0,ADHD-Combined,1
+21009,NYU,11.65,0.0,0.82,104.0,109.0,107.0,77.0,77.0,86.0,ADHD-Combined,1
+21010,NYU,15.69,1.0,0.75,110.0,89.0,100.0,68.0,64.0,64.0,ADHD-Inattentive,3
+21013,NYU,7.51,1.0,-0.61,103.0,103.0,103.0,64.0,60.0,63.0,ADHD-Combined,1
+21014,NYU,15.93,1.0,0.33,109.0,70.0,87.0,70.0,69.0,70.0,ADHD-Combined,1
+21015,NYU,9.3,1.0,1.0,116.0,122.0,119.0,78.0,79.0,78.0,ADHD-Combined,1
+21016,NYU,16.55,1.0,0.81,114.0,109.0,113.0,47.0,45.0,48.0,Typically Developing Children,0
+21017,NYU,11.11,0.0,0.22,98.0,101.0,100.0,69.0,77.0,47.0,ADHD-Inattentive,3
+21018,NYU,11.73,1.0,0.44,113.0,116.0,116.0,,,,Typically Developing Children,0
+21019,NYU,15.53,1.0,0.73,112.0,99.0,107.0,40.0,45.0,43.0,Typically Developing Children,0
+21020,NYU,15.42,0.0,0.91,108.0,67.0,85.0,43.0,53.0,43.0,Typically Developing Children,0
+21021,NYU,15.03,1.0,0.72,116.0,109.0,115.0,,,,ADHD-Inattentive,3
+21022,NYU,9.62,0.0,0.55,105.0,92.0,99.0,90.0,90.0,75.0,ADHD-Combined,1
+21023,NYU,8.11,1.0,0.81,115.0,114.0,116.0,69.0,69.0,66.0,ADHD-Combined,1
+21024,NYU,8.5,0.0,0.53,131.0,133.0,136.0,48.0,51.0,48.0,Typically Developing Children,0
+21025,NYU,8.92,1.0,0.68,87.0,79.0,81.0,65.0,66.0,55.0,ADHD-Inattentive,3
+21026,NYU,7.49,1.0,0.61,105.0,127.0,116.0,71.0,73.0,66.0,ADHD-Combined,1
+21027,NYU,10.43,0.0,0.28,119.0,118.0,120.0,79.0,83.0,65.0,ADHD-Inattentive,3
+21028,NYU,8.52,0.0,0.68,132.0,120.0,129.0,59.0,59.0,52.0,Typically Developing Children,0
+21029,NYU,10.73,1.0,-0.31,120.0,117.0,121.0,49.0,56.0,47.0,Typically Developing Children,0
+21030,NYU,10.74,1.0,0.2,110.0,100.0,,77.0,82.0,56.0,ADHD-Combined,1
+21031,NYU,7.35,0.0,1.0,115.0,97.0,107.0,86.0,90.0,71.0,ADHD-Combined,1
+21032,NYU,8.84,0.0,0.81,138.0,101.0,120.0,63.0,65.0,75.0,ADHD-Combined,1
+21033,NYU,8.08,0.0,0.5,111.0,105.0,109.0,,,,ADHD-Combined,1
+21034,NYU,13.18,1.0,0.72,95.0,106.0,101.0,,,,Typically Developing Children,0
+21035,NYU,13.65,1.0,1.0,118.0,103.0,112.0,81.0,77.0,75.0,ADHD-Combined,1
+21036,NYU,12.55,1.0,0.69,80.0,78.0,77.0,82.0,78.0,90.0,ADHD-Combined,1
+21037,NYU,13.63,1.0,0.75,119.0,114.0,119.0,70.0,77.0,70.0,ADHD-Inattentive,3
+21038,NYU,7.26,1.0,0.61,127.0,108.0,119.0,51.0,56.0,50.0,Typically Developing Children,0
+21039,NYU,7.56,1.0,0.36,101.0,79.0,88.0,60.0,76.0,61.0,ADHD-Combined,1
+21040,NYU,7.62,1.0,0.91,99.0,102.0,100.0,77.0,70.0,90.0,ADHD-Combined,1
+21041,NYU,12.1,0.0,0.48,119.0,119.0,123.0,42.0,43.0,47.0,Typically Developing Children,0
+21042,NYU,9.42,1.0,1.0,94.0,72.0,81.0,75.0,79.0,70.0,ADHD-Combined,1
+21043,NYU,9.17,0.0,0.72,88.0,80.0,83.0,90.0,90.0,90.0,ADHD-Combined,1
+21044,NYU,7.74,1.0,0.91,89.0,93.0,89.0,77.0,81.0,83.0,ADHD-Combined,1
+21046,NYU,9.61,1.0,0.22,104.0,117.0,111.0,75.0,77.0,72.0,ADHD-Combined,1
+1000804,NYU,7.29,1.0,0.83,112.0,103.0,109.0,40.0,41.0,41.0,Typically Developing Children,0
+1023964,NYU,8.29,1.0,0.57,115.0,125.0,123.0,60.0,56.0,48.0,ADHD-Inattentive,3
+1057962,NYU,8.78,1.0,,131.0,121.0,129.0,77.0,81.0,80.0,ADHD-Combined,1
+1099481,NYU,8.04,0.0,0.5,109.0,120.0,116.0,86.0,82.0,85.0,ADHD-Combined,1
+1127915,NYU,12.44,0.0,0.21,117.0,126.0,124.0,42.0,43.0,44.0,Typically Developing Children,0
+1187766,NYU,12.79,1.0,0.73,109.0,134.0,129.0,64.0,52.0,70.0,ADHD-Combined,1
+1208795,NYU,9.57,0.0,0.26,122.0,109.0,118.0,62.0,66.0,43.0,ADHD-Inattentive,3
+1283494,NYU,8.61,1.0,0.67,106.0,106.0,107.0,64.0,69.0,65.0,ADHD-Combined,1
+1320247,NYU,8.59,1.0,0.21,131.0,108.0,122.0,43.0,41.0,48.0,Typically Developing Children,0
+1359325,NYU,10.76,1.0,0.56,131.0,135.0,138.0,,,,Typically Developing Children,0
+1435954,NYU,11.92,1.0,1.0,102.0,119.0,111.0,45.0,44.0,43.0,Typically Developing Children,0
+1471736,NYU,13.32,1.0,0.91,106.0,91.0,99.0,63.0,63.0,52.0,ADHD-Inattentive,3
+1497055,NYU,8.56,1.0,0.62,126.0,119.0,125.0,77.0,76.0,87.0,ADHD-Combined,1
+1511464,NYU,10.12,1.0,0.83,110.0,104.0,108.0,71.0,74.0,62.0,ADHD-Inattentive,3
+1517240,NYU,10.06,1.0,0.47,125.0,117.0,125.0,76.0,77.0,68.0,ADHD-Combined,1
+1567356,NYU,8.91,0.0,0.31,117.0,128.0,125.0,42.0,44.0,43.0,Typically Developing Children,0
+1700637,NYU,7.68,0.0,0.39,93.0,100.0,97.0,43.0,42.0,43.0,Typically Developing Children,0
+1737393,NYU,11.24,1.0,,126.0,128.0,130.0,42.0,41.0,41.0,Typically Developing Children,0
+1740607,NYU,10.26,0.0,0.65,108.0,128.0,119.0,84.0,80.0,67.0,ADHD-Inattentive,3
+1780174,NYU,11.18,1.0,0.52,96.0,118.0,107.0,60.0,61.0,66.0,ADHD-Combined,1
+1854959,NYU,12.99,0.0,0.5,112.0,96.0,105.0,54.0,54.0,59.0,Typically Developing Children,0
+1875084,NYU,7.17,0.0,0.71,85.0,94.0,90.0,45.0,44.0,43.0,Typically Developing Children,0
+1884448,NYU,8.91,1.0,0.19,91.0,109.0,100.0,40.0,40.0,41.0,Typically Developing Children,0
+1918630,NYU,7.55,1.0,0.29,115.0,129.0,125.0,69.0,64.0,65.0,ADHD-Combined,1
+1934623,NYU,8.45,0.0,0.91,111.0,112.0,114.0,42.0,42.0,45.0,Typically Developing Children,0
+1992284,NYU,7.26,1.0,0.13,120.0,106.0,115.0,74.0,68.0,82.0,ADHD-Combined,1
+1995121,NYU,11.43,1.0,1.0,130.0,119.0,127.0,41.0,40.0,46.0,Typically Developing Children,0
+2030383,NYU,13.56,1.0,0.31,141.0,114.0,131.0,55.0,51.0,63.0,ADHD-Combined,1
+2054438,NYU,8.11,1.0,0.27,101.0,103.0,102.0,63.0,61.0,59.0,ADHD-Combined,1
+2107638,NYU,10.41,1.0,0.91,109.0,106.0,109.0,75.0,74.0,72.0,ADHD-Combined,1
+2136051,NYU,9.23,1.0,0.55,127.0,106.0,118.0,42.0,44.0,48.0,Typically Developing Children,0
+2230510,NYU,9.17,1.0,0.58,98.0,93.0,95.0,72.0,71.0,79.0,ADHD-Combined,1
+2260910,NYU,12.07,1.0,0.11,108.0,88.0,98.0,56.0,62.0,52.0,ADHD-Combined,1
+2297413,NYU,11.06,1.0,0.86,114.0,94.0,105.0,77.0,80.0,70.0,ADHD-Inattentive,3
+2306976,NYU,11.53,1.0,0.91,115.0,104.0,111.0,65.0,64.0,68.0,ADHD-Combined,1
+2497695,NYU,11.61,1.0,0.6,107.0,123.0,116.0,82.0,80.0,79.0,ADHD-Combined,1
+2570769,NYU,13.49,1.0,1.0,88.0,82.0,84.0,75.0,70.0,66.0,ADHD-Combined,1
+2682736,NYU,10.78,1.0,1.0,106.0,107.0,107.0,69.0,73.0,74.0,ADHD-Combined,1
+2730704,NYU,10.21,0.0,0.91,107.0,83.0,94.0,55.0,49.0,57.0,Typically Developing Children,0
+2735617,NYU,11.42,1.0,0.83,122.0,126.0,127.0,45.0,49.0,43.0,Typically Developing Children,0
+2741068,NYU,8.53,1.0,0.82,118.0,107.0,114.0,76.0,78.0,72.0,ADHD-Combined,1
+2773205,NYU,8.38,0.0,0.64,98.0,120.0,109.0,83.0,90.0,65.0,ADHD-Inattentive,3
+2821683,NYU,10.69,1.0,0.68,123.0,137.0,134.0,73.0,73.0,58.0,ADHD-Inattentive,3
+2854839,NYU,9.17,0.0,0.45,116.0,126.0,124.0,71.0,76.0,50.0,ADHD-Inattentive,3
+2907383,NYU,12.24,0.0,0.54,111.0,105.0,109.0,47.0,47.0,43.0,Typically Developing Children,0
+2950672,NYU,11.28,1.0,1.0,99.0,95.0,97.0,58.0,65.0,56.0,ADHD-Combined,1
+2983819,NYU,12.28,0.0,0.68,108.0,103.0,107.0,90.0,90.0,80.0,ADHD-Inattentive,3
+2991307,NYU,8.3,1.0,0.77,115.0,117.0,118.0,40.0,40.0,41.0,Typically Developing Children,0
+2996531,NYU,12.62,1.0,0.83,137.0,119.0,132.0,72.0,72.0,72.0,ADHD-Inattentive,3
+3011311,NYU,11.56,0.0,0.75,115.0,91.0,103.0,47.0,44.0,43.0,Typically Developing Children,0
+3163200,NYU,11.91,1.0,1.0,120.0,117.0,121.0,49.0,50.0,46.0,Typically Developing Children,0
+3174224,NYU,8.49,1.0,0.95,109.0,88.0,99.0,79.0,83.0,76.0,ADHD-Combined,1
+3235580,NYU,8.61,0.0,0.44,123.0,107.0,117.0,66.0,80.0,69.0,ADHD-Combined,1
+3243657,NYU,8.56,0.0,0.46,100.0,99.0,99.0,41.0,45.0,41.0,Typically Developing Children,0
+3349205,NYU,10.21,0.0,0.2,104.0,97.0,100.0,75.0,68.0,63.0,ADHD-Inattentive,3
+3349423,NYU,12.59,1.0,0.82,121.0,120.0,124.0,42.0,46.0,43.0,Typically Developing Children,0
+3433846,NYU,10.36,1.0,0.82,107.0,97.0,102.0,64.0,65.0,60.0,ADHD-Combined,1
+3441455,NYU,9.26,1.0,1.0,135.0,116.0,128.0,63.0,61.0,54.0,ADHD-Inattentive,3
+3457975,NYU,7.86,0.0,0.82,123.0,126.0,128.0,86.0,84.0,73.0,ADHD-Combined,1
+3518345,NYU,7.67,0.0,0.67,119.0,126.0,124.0,45.0,44.0,47.0,Typically Developing Children,0
+3542588,NYU,8.05,0.0,1.0,98.0,94.0,107.0,74.0,80.0,63.0,ADHD-Combined,1
+3601861,NYU,9.24,0.0,0.39,99.0,82.0,88.0,82.0,79.0,90.0,ADHD-Combined,1
+3619797,NYU,7.49,1.0,0.16,106.0,100.0,103.0,74.0,73.0,71.0,ADHD-Combined,1
+3650634,NYU,13.25,0.0,0.91,99.0,101.0,100.0,42.0,43.0,44.0,Typically Developing Children,0
+3653737,NYU,9.38,1.0,0.24,106.0,104.0,106.0,63.0,61.0,66.0,ADHD-Combined,1
+3662296,NYU,12.45,0.0,0.76,90.0,104.0,98.0,42.0,43.0,47.0,Typically Developing Children,0
+3679455,NYU,11.97,1.0,1.0,114.0,89.0,102.0,73.0,68.0,81.0,ADHD-Combined,1
+3845761,NYU,8.19,1.0,0.29,117.0,102.0,110.0,40.0,40.0,43.0,Typically Developing Children,0
+3999344,NYU,9.27,0.0,0.33,134.0,98.0,116.0,45.0,48.0,65.0,Typically Developing Children,0
+4060823,NYU,11.8,1.0,0.86,85.0,107.0,95.0,65.0,76.0,52.0,ADHD-Inattentive,3
+4079254,NYU,10.19,1.0,0.8,119.0,106.0,115.0,43.0,45.0,43.0,Typically Developing Children,0
+4084645,NYU,7.63,0.0,0.16,110.0,108.0,111.0,42.0,46.0,50.0,Typically Developing Children,0
+4095229,NYU,9.32,1.0,0.82,99.0,92.0,95.0,60.0,64.0,58.0,ADHD-Combined,1
+4116166,NYU,10.81,0.0,0.46,122.0,93.0,108.0,72.0,60.0,86.0,ADHD-Combined,1
+4154672,NYU,9.23,1.0,0.77,118.0,117.0,119.0,76.0,73.0,74.0,ADHD-Combined,1
+4164316,NYU,10.69,1.0,0.29,92.0,72.0,80.0,42.0,40.0,44.0,Typically Developing Children,0
+4187857,NYU,13.28,1.0,0.82,105.0,111.0,109.0,62.0,55.0,54.0,ADHD-Combined,1
+4562206,NYU,7.91,0.0,0.4,112.0,104.0,109.0,42.0,42.0,47.0,Typically Developing Children,0
+4827048,NYU,13.22,0.0,0.69,108.0,99.0,104.0,44.0,45.0,56.0,Typically Developing Children,0
+5164727,NYU,10.16,0.0,0.16,117.0,109.0,115.0,90.0,90.0,90.0,ADHD-Combined,1
+5971050,NYU,7.24,1.0,0.58,101.0,88.0,94.0,68.0,64.0,71.0,ADHD-Combined,1
+6206397,NYU,11.56,0.0,0.76,85.0,79.0,80.0,50.0,53.0,46.0,Typically Developing Children,0
+6568351,NYU,8.1,0.0,0.05,102.0,99.0,101.0,52.0,59.0,49.0,Typically Developing Children,0
+8009688,NYU,11.33,0.0,0.69,101.0,116.0,109.0,84.0,84.0,86.0,ADHD-Inattentive,3
+8415034,NYU,11.79,0.0,0.52,108.0,95.0,102.0,47.0,47.0,46.0,Typically Developing Children,0
+8692452,NYU,12.25,1.0,0.82,120.0,127.0,123.0,45.0,43.0,52.0,Typically Developing Children,0
+8697774,NYU,9.92,1.0,0.91,97.0,106.0,101.0,67.0,67.0,79.0,ADHD-Combined,1
+8834383,NYU,8.8,1.0,0.57,106.0,103.0,106.0,56.0,51.0,47.0,Typically Developing Children,0
+8915162,NYU,10.7,1.0,1.0,136.0,124.0,134.0,76.0,69.0,83.0,ADHD-Combined,1
+9326955,NYU,10.92,1.0,1.0,95.0,96.0,95.0,76.0,76.0,87.0,ADHD-Combined,1
+9578663,NYU,8.26,0.0,0.83,143.0,117.0,134.0,42.0,42.0,43.0,Typically Developing Children,0
+9750701,NYU,10.74,1.0,0.91,103.0,121.0,113.0,41.0,40.0,43.0,Typically Developing Children,0
+9907452,NYU,9.98,1.0,0.74,130.0,127.0,132.0,62.0,64.0,46.0,ADHD-Inattentive,3
+10001,NYU,11.17,0.0,0.52,106.0,91.0,99.0,90.0,90.0,80.0,ADHD-Inattentive,3
+10003,NYU,9.29,0.0,0.11,107.0,93.0,100.0,42.0,42.0,43.0,Typically Developing Children,0
+10004,NYU,13.75,0.0,0.13,,,,42.0,43.0,44.0,Typically Developing Children,0
+10005,NYU,11.92,1.0,0.68,98.0,118.0,108.0,63.0,59.0,70.0,ADHD-Hyperactive/Impulsive,2
+10016,NYU,8.7,1.0,0.42,87.0,78.0,80.0,74.0,78.0,76.0,ADHD-Combined,1
+10009,NYU,12.1,1.0,0.64,112.0,99.0,107.0,43.0,42.0,43.0,Typically Developing Children,0
+10010,NYU,11.32,1.0,0.73,141.0,133.0,142.0,45.0,44.0,44.0,Typically Developing Children,0
+10012,NYU,12.41,0.0,0.42,102.0,97.0,100.0,82.0,67.0,74.0,ADHD-Combined,1
+10018,NYU,11.54,1.0,0.57,89.0,100.0,94.0,70.0,74.0,66.0,ADHD-Combined,1
+10020,NYU,8.37,0.0,0.79,105.0,86.0,95.0,80.0,76.0,77.0,ADHD-Combined,1
+10021,NYU,12.54,0.0,0.65,112.0,105.0,109.0,56.0,56.0,62.0,Typically Developing Children,0
+10022,NYU,12.12,1.0,0.22,108.0,100.0,105.0,78.0,73.0,79.0,ADHD-Combined,1
+10023,NYU,13.42,1.0,0.31,104.0,105.0,105.0,50.0,52.0,54.0,Typically Developing Children,0
+10028,NYU,9.42,1.0,1.0,99.0,87.0,92.0,69.0,67.0,70.0,ADHD-Inattentive,3
+10030,NYU,12.41,1.0,0.43,100.0,105.0,103.0,75.0,75.0,72.0,ADHD-Inattentive,3
+10038,NYU,12.79,0.0,0.28,142.0,129.0,140.0,47.0,45.0,47.0,Typically Developing Children,0
+10034,NYU,10.86,0.0,0.82,99.0,111.0,106.0,42.0,42.0,43.0,Typically Developing Children,0
+10031,NYU,11.87,0.0,0.31,97.0,77.0,85.0,54.0,53.0,54.0,Typically Developing Children,0
+10032,NYU,11.1,1.0,1.0,91.0,91.0,89.0,80.0,77.0,78.0,ADHD-Combined,1
+10035,NYU,8.95,1.0,0.78,109.0,106.0,109.0,71.0,79.0,54.0,ADHD-Inattentive,3
+10037,NYU,10.9,1.0,0.83,100.0,85.0,91.0,68.0,67.0,78.0,ADHD-Combined,1
+10039,NYU,13.28,1.0,0.69,93.0,86.0,87.0,47.0,46.0,50.0,Typically Developing Children,0
+10042,NYU,10.65,1.0,0.91,100.0,115.0,108.0,65.0,59.0,56.0,ADHD-Combined,1
+10044,NYU,9.81,,0.33,98.0,119.0,108.0,,,,ADHD-Combined,1
+10050,NYU,17.43,1.0,1.0,119.0,97.0,109.0,71.0,69.0,75.0,ADHD-Combined,1
+10051,NYU,15.4,1.0,0.95,109.0,102.0,107.0,55.0,57.0,47.0,ADHD-Inattentive,3
+10052,NYU,16.31,1.0,1.0,83.0,83.0,81.0,46.0,46.0,43.0,Typically Developing Children,0
+10053,NYU,15.28,0.0,,99.0,103.0,101.0,42.0,43.0,44.0,Typically Developing Children,0
+10056,NYU,15.63,1.0,0.64,,,,,,,ADHD-Inattentive,3
+10057,NYU,17.7,1.0,0.68,111.0,92.0,102.0,40.0,40.0,46.0,Typically Developing Children,0
+10058,NYU,14.2,1.0,,121.0,96.0,109.0,44.0,42.0,43.0,Typically Developing Children,0
+10059,NYU,17.89,0.0,1.0,127.0,124.0,128.0,45.0,45.0,55.0,Typically Developing Children,0
+10054,NYU,17.83,1.0,,,,,53.0,45.0,49.0,Typically Developing Children,0
+10055,NYU,10.86,1.0,0.0,97.0,88.0,91.0,43.0,40.0,44.0,Typically Developing Children,0
+10048,NYU,14.95,1.0,0.54,120.0,111.0,118.0,72.0,81.0,61.0,ADHD-Combined,1
+10060,NYU,8.75,1.0,0.67,93.0,104.0,99.0,76.0,79.0,67.0,ADHD-Combined,1
+10047,NYU,12.72,1.0,0.91,109.0,131.0,122.0,65.0,68.0,66.0,ADHD-Combined,1
+10061,NYU,11.41,1.0,1.0,99.0,103.0,101.0,79.0,79.0,68.0,ADHD-Inattentive,3
+10062,NYU,16.14,1.0,1.0,132.0,107.0,122.0,70.0,72.0,62.0,ADHD-Inattentive,3
+10063,NYU,15.91,0.0,0.38,109.0,99.0,105.0,42.0,45.0,47.0,Typically Developing Children,0
+10064,NYU,15.9,1.0,0.76,95.0,107.0,101.0,81.0,81.0,90.0,ADHD-Combined,1
+10065,NYU,14.19,0.0,0.75,91.0,89.0,88.0,46.0,45.0,44.0,Typically Developing Children,0
+10066,NYU,13.9,0.0,-0.2,122.0,106.0,116.0,42.0,47.0,47.0,Typically Developing Children,0
+10067,NYU,13.1,1.0,0.83,109.0,118.0,115.0,74.0,67.0,77.0,ADHD-Inattentive,3
+10068,NYU,13.3,1.0,0.5,,,,,,,Typically Developing Children,0
+10069,NYU,16.93,1.0,-0.11,120.0,120.0,124.0,42.0,40.0,43.0,Typically Developing Children,0
+10119,NYU,7.77,1.0,1.0,101.0,88.0,94.0,81.0,79.0,63.0,ADHD-Inattentive,3
+10109,NYU,16.08,0.0,0.45,122.0,105.0,115.0,58.0,51.0,74.0,ADHD-Combined,1
+10110,NYU,16.08,0.0,0.57,99.0,97.0,99.0,47.0,43.0,43.0,Typically Developing Children,0
+10111,NYU,7.74,1.0,,108.0,88.0,98.0,41.0,40.0,41.0,Typically Developing Children,0
+10046,NYU,9.75,1.0,0.95,133.0,109.0,124.0,43.0,44.0,44.0,Typically Developing Children,0
+10112,NYU,14.79,1.0,0.6,116.0,106.0,112.0,43.0,46.0,43.0,Typically Developing Children,0
+10107,NYU,17.37,1.0,0.82,104.0,99.0,102.0,68.0,66.0,52.0,ADHD-Inattentive,3
+10019,NYU,14.81,1.0,0.65,116.0,119.0,120.0,76.0,78.0,61.0,ADHD-Combined,1
+10077,NYU,8.03,0.0,0.17,99.0,77.0,86.0,42.0,42.0,43.0,Typically Developing Children,0
+10078,NYU,8.19,1.0,-0.04,113.0,125.0,121.0,67.0,73.0,54.0,ADHD-Combined,1
+10079,NYU,15.27,1.0,0.75,96.0,110.0,104.0,50.0,46.0,45.0,Typically Developing Children,0
+10080,NYU,17.86,0.0,0.58,106.0,103.0,106.0,47.0,47.0,43.0,Typically Developing Children,0
+10008,NYU,14.48,0.0,0.82,113.0,106.0,111.0,42.0,45.0,47.0,Typically Developing Children,0
+10014,NYU,7.55,0.0,0.86,99.0,98.0,99.0,42.0,42.0,43.0,Typically Developing Children,0
+10089,NYU,14.87,0.0,0.81,107.0,106.0,107.0,42.0,43.0,44.0,Typically Developing Children,0
+10090,NYU,16.32,1.0,1.0,96.0,93.0,94.0,77.0,72.0,87.0,ADHD-Combined,1
+10091,NYU,8.93,1.0,1.0,77.0,93.0,83.0,77.0,73.0,74.0,ADHD-Combined,1
+10092,NYU,17.3,1.0,0.9,113.0,104.0,109.0,47.0,51.0,43.0,Typically Developing Children,0
+10045,NYU,12.49,1.0,0.55,109.0,137.0,126.0,41.0,41.0,43.0,Typically Developing Children,0
+10093,NYU,15.21,0.0,0.96,,,,42.0,43.0,43.0,Typically Developing Children,0
+10094,NYU,15.21,0.0,0.55,,,,42.0,43.0,43.0,Typically Developing Children,0
+10095,NYU,14.39,1.0,0.52,81.0,84.0,81.0,69.0,69.0,86.0,ADHD-Combined,1
+10096,NYU,14.94,1.0,0.57,119.0,104.0,113.0,70.0,73.0,57.0,ADHD-Inattentive,3
+10097,NYU,14.38,0.0,0.91,119.0,120.0,123.0,41.0,41.0,43.0,Typically Developing Children,0
+10098,NYU,7.6,1.0,,101.0,98.0,100.0,59.0,51.0,65.0,ADHD-Combined,1
+10099,NYU,9.96,0.0,0.4,120.0,99.0,110.0,57.0,55.0,66.0,Typically Developing Children,0
+10100,NYU,16.88,1.0,0.42,121.0,123.0,125.0,43.0,44.0,43.0,Typically Developing Children,0
+10101,NYU,14.2,1.0,0.75,107.0,79.0,92.0,79.0,81.0,79.0,ADHD-Combined,1
+10102,NYU,16.55,1.0,0.29,88.0,96.0,91.0,42.0,42.0,43.0,Typically Developing Children,0
+10108,NYU,17.15,0.0,0.91,116.0,115.0,115.0,68.0,69.0,55.0,ADHD-Inattentive,3
+10002,NYU,13.24,0.0,0.52,65.0,89.0,75.0,66.0,65.0,62.0,ADHD-Inattentive,3
+10011,NYU,9.16,0.0,0.52,102.0,107.0,106.0,90.0,90.0,80.0,ADHD-Inattentive,3
+10113,NYU,14.91,0.0,0.56,111.0,110.0,113.0,59.0,60.0,44.0,Typically Developing Children,0
+10114,NYU,16.73,1.0,0.52,,,,40.0,40.0,46.0,Typically Developing Children,0
+10115,NYU,15.32,1.0,0.92,98.0,89.0,93.0,59.0,64.0,49.0,ADHD-Inattentive,3
+10006,NYU,11.18,0.0,0.55,117.0,87.0,101.0,44.0,42.0,43.0,Typically Developing Children,0
+10105,NYU,7.43,0.0,0.21,95.0,103.0,99.0,73.0,67.0,69.0,ADHD-Inattentive,3
+10024,NYU,8.26,1.0,0.62,114.0,107.0,112.0,40.0,40.0,43.0,Typically Developing Children,0
+10015,NYU,11.21,1.0,0.86,119.0,133.0,129.0,58.0,58.0,48.0,ADHD-Inattentive,3
+10106,NYU,11.82,1.0,0.5,106.0,91.0,99.0,63.0,58.0,54.0,ADHD-Inattentive,3
+10116,NYU,16.77,1.0,0.65,115.0,109.0,114.0,61.0,59.0,68.0,ADHD-Inattentive,3
+10117,NYU,9.35,1.0,0.74,95.0,103.0,99.0,62.0,55.0,62.0,Typically Developing Children,0
+10118,NYU,13.33,1.0,1.0,89.0,83.0,84.0,65.0,66.0,77.0,ADHD-Combined,1
+10120,NYU,17.09,0.0,0.83,,,,42.0,45.0,43.0,Typically Developing Children,0
+10026,NYU,11.73,1.0,0.81,132.0,123.0,131.0,68.0,56.0,76.0,ADHD-Combined,1
+10121,NYU,14.18,0.0,0.74,108.0,124.0,117.0,42.0,43.0,44.0,Typically Developing Children,0
+10122,NYU,16.28,1.0,0.83,122.0,120.0,125.0,40.0,40.0,46.0,Typically Developing Children,0
+10123,NYU,16.13,1.0,0.69,109.0,106.0,109.0,81.0,81.0,49.0,Typically Developing Children,0
+10082,NYU,11.4,1.0,0.73,141.0,133.0,142.0,43.0,44.0,44.0,Typically Developing Children,0
+10074,NYU,8.06,1.0,0.43,92.0,88.0,88.0,65.0,63.0,80.0,ADHD-Combined,1
+10075,NYU,11.09,1.0,0.6,77.0,72.0,73.0,60.0,56.0,66.0,ADHD-Inattentive,3
+10076,NYU,15.95,0.0,0.57,118.0,106.0,113.0,42.0,40.0,43.0,Typically Developing Children,0
+10103,NYU,9.59,1.0,0.24,106.0,104.0,106.0,63.0,61.0,66.0,ADHD-Combined,1
+10081,NYU,15.81,0.0,0.6,,,,71.0,73.0,47.0,ADHD-Inattentive,3
+10083,NYU,14.42,0.0,0.75,132.0,124.0,132.0,42.0,45.0,44.0,Typically Developing Children,0
+10084,NYU,17.96,0.0,0.48,113.0,102.0,108.0,45.0,43.0,47.0,Typically Developing Children,0
+10085,NYU,11.37,0.0,0.33,82.0,79.0,78.0,99.0,77.0,90.0,ADHD-Combined,1
+10036,NYU,9.45,0.0,0.47,86.0,86.0,84.0,50.0,49.0,60.0,Typically Developing Children,0
+10086,NYU,15.83,1.0,0.63,109.0,93.0,102.0,73.0,72.0,71.0,ADHD-Combined,1
+10027,NYU,8.28,1.0,0.91,100.0,92.0,96.0,56.0,56.0,59.0,ADHD-Combined,1
+10087,NYU,17.61,1.0,0.47,82.0,108.0,95.0,84.0,86.0,56.0,ADHD-Inattentive,3
+10025,NYU,8.75,1.0,0.74,109.0,88.0,99.0,71.0,69.0,76.0,ADHD-Combined,1
+10029,NYU,13.09,0.0,0.43,126.0,121.0,127.0,73.0,60.0,68.0,ADHD-Combined,1
+10017,NYU,12.38,1.0,0.76,98.0,90.0,94.0,77.0,79.0,66.0,ADHD-Combined,1
+10049,NYU,7.35,1.0,0.65,115.0,96.0,106.0,77.0,74.0,78.0,ADHD-Combined,1
+10070,NYU,10.52,1.0,0.46,111.0,97.0,105.0,41.0,40.0,43.0,Typically Developing Children,0
+10071,NYU,14.09,1.0,0.83,80.0,88.0,83.0,74.0,69.0,72.0,ADHD-Inattentive,3
+10033,NYU,10.97,1.0,0.36,104.0,97.0,100.0,73.0,77.0,54.0,ADHD-Inattentive,3
+10072,NYU,7.25,1.0,0.45,108.0,107.0,109.0,58.0,53.0,50.0,ADHD-Combined,1
+10073,NYU,14.46,1.0,0.45,88.0,79.0,82.0,68.0,67.0,70.0,ADHD-Combined,1
+10104,NYU,13.35,1.0,0.76,127.0,114.0,123.0,61.0,67.0,48.0,ADHD-Inattentive,3
+10088,NYU,14.66,1.0,0.91,115.0,132.0,126.0,50.0,48.0,43.0,Typically Developing Children,0
+10040,NYU,9.94,1.0,0.65,141.0,117.0,133.0,61.0,61.0,60.0,ADHD-Combined,1
+10124,NYU,14.06,0.0,0.62,109.0,119.0,115.0,44.0,43.0,44.0,Typically Developing Children,0
+10041,NYU,9.22,1.0,0.43,109.0,99.0,105.0,62.0,61.0,83.0,ADHD-Hyperactive/Impulsive,2
+10125,NYU,7.19,1.0,0.33,120.0,131.0,129.0,46.0,46.0,45.0,Typically Developing Children,0
+10007,NYU,11.41,0.0,0.76,95.0,93.0,95.0,77.0,77.0,69.0,ADHD-Inattentive,3
+10126,NYU,9.7,1.0,0.91,83.0,96.0,88.0,79.0,77.0,85.0,ADHD-Combined,1
+10127,NYU,8.14,1.0,0.04,132.0,121.0,130.0,77.0,79.0,74.0,ADHD-Combined,1
+10128,NYU,9.53,1.0,0.82,112.0,136.0,127.0,56.0,58.0,60.0,Typically Developing Children,0
+10129,NYU,8.39,0.0,0.38,,,,67.0,71.0,47.0,ADHD-Inattentive,3
+10013,NYU,9.55,1.0,0.67,106.0,88.0,97.0,62.0,58.0,58.0,ADHD-Combined,1
+10043,NYU,8.16,0.0,0.36,125.0,99.0,112.0,42.0,42.0,45.0,Typically Developing Children,0
+27000,NeuroIMAGE,20.9,0.0,1.0,,,,,,,Typically Developing Children,0
+27003,NeuroIMAGE,17.54,1.0,-1.0,,,,,,,ADHD-Combined,1
+27004,NeuroIMAGE,14.24,1.0,-1.0,,,,,,,ADHD-Combined,1
+27005,NeuroIMAGE,18.65,0.0,-1.0,,,,,,,Typically Developing Children,0
+27007,NeuroIMAGE,16.92,1.0,1.0,,,,,,,ADHD-Combined,1
+27008,NeuroIMAGE,25.04,1.0,1.0,,,,,,,Typically Developing Children,0
+27010,NeuroIMAGE,16.45,0.0,1.0,,,,,,,Typically Developing Children,0
+27011,NeuroIMAGE,20.82,1.0,1.0,,,,,,,ADHD-Combined,1
+27012,NeuroIMAGE,14.05,0.0,,,,,,,,Typically Developing Children,0
+27015,NeuroIMAGE,20.34,0.0,1.0,,,,,,,Typically Developing Children,0
+27016,NeuroIMAGE,20.31,0.0,1.0,,,,,,,Typically Developing Children,0
+27017,NeuroIMAGE,26.31,0.0,1.0,,,,,,,Typically Developing Children,0
+27018,NeuroIMAGE,19.08,1.0,,,,,,,,ADHD-Combined,1
+27020,NeuroIMAGE,23.59,0.0,1.0,,,,,,,Typically Developing Children,0
+27021,NeuroIMAGE,20.02,0.0,1.0,,,,,,,Typically Developing Children,0
+27022,NeuroIMAGE,16.65,0.0,1.0,,,,,,,Typically Developing Children,0
+27023,NeuroIMAGE,18.08,1.0,1.0,,,,,,,ADHD-Combined,1
+27024,NeuroIMAGE,20.67,0.0,1.0,,,,,,,Typically Developing Children,0
+27025,NeuroIMAGE,21.53,0.0,1.0,,,,,,,Typically Developing Children,0
+27026,NeuroIMAGE,20.55,0.0,1.0,,,,,,,Typically Developing Children,0
+27028,NeuroIMAGE,14.94,1.0,1.0,,,,,,,ADHD-Combined,1
+27034,NeuroIMAGE,13.35,1.0,1.0,,,,,,,ADHD-Combined,1
+27037,NeuroIMAGE,17.74,1.0,1.0,,,,,,,ADHD-Combined,1
+27040,NeuroIMAGE,17.18,1.0,1.0,,,,,,,ADHD-Combined,1
+27042,NeuroIMAGE,16.72,1.0,1.0,,,,,,,ADHD-Combined,1
+1017176,NeuroIMAGE,11.66,0.0,1.0,,,,,,,Typically Developing Children,0
+1125505,NeuroIMAGE,19.3,1.0,1.0,,,,,,,Typically Developing Children,0
+1208586,NeuroIMAGE,20.89,1.0,1.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+1312097,NeuroIMAGE,15.41,1.0,1.0,,,,,,,Typically Developing Children,0
+1411495,NeuroIMAGE,15.21,0.0,1.0,,,,,,,Typically Developing Children,0
+1438162,NeuroIMAGE,11.85,0.0,1.0,,,,,,,ADHD-Combined,1
+1538046,NeuroIMAGE,14.59,0.0,1.0,,,,,,,Typically Developing Children,0
+1585708,NeuroIMAGE,15.96,1.0,1.0,,,,,,,ADHD-Combined,1
+1588809,NeuroIMAGE,20.08,0.0,1.0,,,,,,,Typically Developing Children,0
+2029723,NeuroIMAGE,16.5,1.0,1.0,,,,,,,ADHD-Combined,1
+2074737,NeuroIMAGE,14.09,1.0,1.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+2352986,NeuroIMAGE,20.47,1.0,1.0,,,,,,,Typically Developing Children,0
+2419464,NeuroIMAGE,20.04,0.0,1.0,,,,,,,Typically Developing Children,0
+2574674,NeuroIMAGE,14.05,0.0,1.0,,,,,,,Typically Developing Children,0
+2671604,NeuroIMAGE,17.46,1.0,1.0,,,,,,,Typically Developing Children,0
+2756846,NeuroIMAGE,19.27,0.0,1.0,,,,,,,Typically Developing Children,0
+2876903,NeuroIMAGE,11.05,1.0,0.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+2961243,NeuroIMAGE,16.51,1.0,1.0,,,,,,,ADHD-Combined,1
+3007585,NeuroIMAGE,19.05,1.0,1.0,,,,,,,Typically Developing Children,0
+3048588,NeuroIMAGE,13.92,1.0,1.0,,,,,,,ADHD-Combined,1
+3082137,NeuroIMAGE,17.93,1.0,-1.0,,,,,,,ADHD-Combined,1
+3108222,NeuroIMAGE,13.33,1.0,1.0,,,,,,,ADHD-Combined,1
+3190461,NeuroIMAGE,19.88,1.0,1.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+3304956,NeuroIMAGE,15.78,1.0,1.0,,,,,,,Typically Developing Children,0
+3322144,NeuroIMAGE,17.5,1.0,1.0,,,,,,,ADHD-Combined,1
+3449233,NeuroIMAGE,20.15,1.0,1.0,,,,,,,ADHD-Combined,1
+3515506,NeuroIMAGE,18.8,1.0,1.0,,,,,,,ADHD-Inattentive,3
+3566449,NeuroIMAGE,17.78,1.0,1.0,,,,,,,ADHD-Combined,1
+3808273,NeuroIMAGE,14.25,1.0,1.0,,,,,,,ADHD-Combined,1
+3858891,NeuroIMAGE,18.32,1.0,1.0,,,,,,,Typically Developing Children,0
+3888614,NeuroIMAGE,16.8,1.0,1.0,,,,,,,ADHD-Combined,1
+3941358,NeuroIMAGE,18.2,1.0,1.0,,,,,,,ADHD-Combined,1
+3959823,NeuroIMAGE,17.5,0.0,1.0,,,,,,,Typically Developing Children,0
+3980079,NeuroIMAGE,19.15,1.0,1.0,,,,,,,ADHD-Combined,1
+4020830,NeuroIMAGE,18.19,0.0,1.0,,,,,,,Typically Developing Children,0
+4134561,NeuroIMAGE,15.55,1.0,1.0,,,,,,,Typically Developing Children,0
+4239636,NeuroIMAGE,20.54,1.0,-1.0,,,,,,,ADHD-Combined,1
+4285031,NeuroIMAGE,12.84,1.0,1.0,,,,,,,Typically Developing Children,0
+4919979,NeuroIMAGE,12.02,0.0,1.0,,,,,,,ADHD-Combined,1
+5045355,NeuroIMAGE,19.66,0.0,1.0,,,,,,,ADHD-Combined,1
+6115230,NeuroIMAGE,19.39,1.0,-1.0,,,,,,,Typically Developing Children,0
+7339173,NeuroIMAGE,21.74,0.0,-1.0,,,,,,,Typically Developing Children,0
+7446626,NeuroIMAGE,13.81,0.0,1.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+7504392,NeuroIMAGE,18.01,0.0,1.0,,,,,,,ADHD-Combined,1
+8387093,NeuroIMAGE,18.59,1.0,-1.0,,,,,,,ADHD-Hyperactive/Impulsive,2
+8409791,NeuroIMAGE,17.59,1.0,1.0,,,,,,,Typically Developing Children,0
+8991934,NeuroIMAGE,17.01,0.0,1.0,,,,,,,Typically Developing Children,0
+9956994,NeuroIMAGE,18.02,0.0,1.0,,,,,,,Typically Developing Children,0
+23000,OHSU,10.42,0.0,1.0,,,104.0,,,,ADHD-Combined,1
+23001,OHSU,9.33,1.0,1.0,,,96.0,,,,Typically Developing Children,0
+23002,OHSU,10.67,1.0,1.0,,,136.0,,,,ADHD-Combined,1
+23003,OHSU,7.67,1.0,1.0,,,126.0,,,,ADHD-Hyperactive/Impulsive,2
+23004,OHSU,9.33,1.0,1.0,,,103.8,,,,ADHD-Combined,1
+23005,OHSU,11.75,1.0,1.0,,,104.0,,,,Typically Developing Children,0
+23006,OHSU,9.25,0.0,1.0,,,114.0,,,,Typically Developing Children,0
+23007,OHSU,11.08,1.0,1.0,,,112.0,,,,ADHD-Inattentive,3
+23008,OHSU,9.17,1.0,1.0,,,112.0,,,,Typically Developing Children,0
+23010,OHSU,7.67,0.0,1.0,,,118.0,,,,Typically Developing Children,0
+23011,OHSU,8.92,1.0,1.0,,,104.0,,,,Typically Developing Children,0
+23012,OHSU,11.33,0.0,1.0,,,120.0,,,,ADHD-Combined,1
+23013,OHSU,10.58,1.0,1.0,,,94.0,,,,Typically Developing Children,0
+23016,OHSU,10.25,0.0,1.0,,,143.7,,,,Typically Developing Children,0
+23017,OHSU,12.5,0.0,1.0,,,112.0,,,,Typically Developing Children,0
+23018,OHSU,9.5,0.0,1.0,,,100.0,,,,Typically Developing Children,0
+23019,OHSU,8.08,0.0,1.0,,,132.0,,,,Typically Developing Children,0
+23020,OHSU,11.0,1.0,1.0,,,122.0,,,,Typically Developing Children,0
+23024,OHSU,9.58,0.0,1.0,,,98.0,,,,Typically Developing Children,0
+23025,OHSU,8.33,0.0,1.0,,,98.0,,,,Typically Developing Children,0
+23026,OHSU,8.33,0.0,1.0,,,106.0,,,,Typically Developing Children,0
+23027,OHSU,11.58,1.0,1.0,,,100.0,,,,Typically Developing Children,0
+23028,OHSU,9.92,0.0,1.0,,,117.1,,,,Typically Developing Children,0
+23030,OHSU,8.5,1.0,1.0,,,120.0,,,,Typically Developing Children,0
+23031,OHSU,11.92,1.0,1.0,,,126.0,,,,Typically Developing Children,0
+23033,OHSU,8.5,0.0,1.0,,,120.0,,,,Typically Developing Children,0
+23035,OHSU,9.75,1.0,1.0,,,105.7,,,,Typically Developing Children,0
+23036,OHSU,9.75,0.0,1.0,,,128.0,,,,Typically Developing Children,0
+23037,OHSU,9.42,1.0,1.0,,,108.0,,,,Typically Developing Children,0
+23038,OHSU,9.33,1.0,1.0,,,124.0,,,,Typically Developing Children,0
+23039,OHSU,11.17,1.0,1.0,,,114.0,,,,Typically Developing Children,0
+23040,OHSU,7.5,0.0,1.0,,,126.0,,,,Typically Developing Children,0
+23041,OHSU,9.92,0.0,1.0,,,128.5,,,,Typically Developing Children,0
+23042,OHSU,8.08,0.0,1.0,,,98.0,,,,Typically Developing Children,0
+1084283,OHSU,11.0,1.0,1.0,,,110.0,,69.0,69.0,ADHD-Combined,1
+1084884,OHSU,9.42,0.0,1.0,,,106.0,,48.0,44.0,Typically Developing Children,0
+1108916,OHSU,8.5,1.0,1.0,,,116.0,,70.0,85.0,ADHD-Combined,1
+1206380,OHSU,9.17,1.0,1.0,,,90.0,,63.0,66.0,ADHD-Inattentive,3
+1340333,OHSU,7.42,0.0,1.0,,,98.0,,80.0,90.0,ADHD-Combined,1
+1386056,OHSU,8.0,1.0,1.0,,,134.0,,55.0,45.0,Typically Developing Children,0
+1411223,OHSU,9.17,1.0,1.0,,,112.0,,79.0,85.0,ADHD-Combined,1
+1418396,OHSU,8.67,1.0,1.0,,,98.0,,51.0,50.0,Typically Developing Children,0
+1421489,OHSU,8.75,1.0,1.0,,,118.0,,48.0,41.0,Typically Developing Children,0
+1481430,OHSU,11.92,1.0,1.0,,,116.0,,58.0,53.0,Typically Developing Children,0
+1502229,OHSU,8.58,0.0,1.0,,,120.0,,45.0,41.0,Typically Developing Children,0
+1536593,OHSU,8.58,0.0,1.0,,,136.0,,77.0,68.0,ADHD-Combined,1
+1548937,OHSU,11.17,1.0,1.0,,,126.0,,40.0,45.0,Typically Developing Children,0
+1552181,OHSU,9.83,0.0,1.0,,,126.0,,69.0,48.0,ADHD-Inattentive,3
+1647968,OHSU,11.0,0.0,1.0,,,92.0,,44.0,47.0,Typically Developing Children,0
+1664335,OHSU,9.0,0.0,1.0,,,144.0,,42.0,41.0,Typically Developing Children,0
+1679142,OHSU,10.33,1.0,1.0,,,130.0,,50.0,45.0,Typically Developing Children,0
+1696588,OHSU,8.75,0.0,1.0,,,104.0,,42.0,41.0,Typically Developing Children,0
+1743472,OHSU,8.75,1.0,1.0,,,100.0,,79.0,72.0,ADHD-Combined,1
+2054310,OHSU,8.42,1.0,1.0,,,110.0,,63.0,66.0,ADHD-Combined,1
+2054998,OHSU,7.33,0.0,1.0,,,108.0,,45.0,48.0,Typically Developing Children,0
+2071989,OHSU,8.25,1.0,1.0,,,132.0,,65.0,66.0,ADHD-Combined,1
+2124248,OHSU,9.33,0.0,1.0,,,128.0,,45.0,44.0,Typically Developing Children,0
+2155356,OHSU,9.33,0.0,1.0,,,124.0,,40.0,42.0,Typically Developing Children,0
+2232376,OHSU,10.33,0.0,1.0,,,110.0,,40.0,42.0,Typically Developing Children,0
+2232413,OHSU,9.17,1.0,1.0,,,104.0,,41.0,41.0,Typically Developing Children,0
+2288903,OHSU,7.42,1.0,1.0,,,120.0,,71.0,63.0,ADHD-Combined,1
+2292940,OHSU,8.0,1.0,1.0,,,90.0,,81.0,90.0,ADHD-Combined,1
+2409220,OHSU,7.67,1.0,1.0,,,128.0,,52.0,42.0,Typically Developing Children,0
+2415970,OHSU,8.58,1.0,1.0,,,112.0,,70.0,50.0,ADHD-Inattentive,3
+2426523,OHSU,7.92,0.0,1.0,,,120.0,,45.0,51.0,Typically Developing Children,0
+2427434,OHSU,8.08,0.0,1.0,,,137.0,,42.0,41.0,Typically Developing Children,0
+2455205,OHSU,7.5,1.0,1.0,,,86.0,,81.0,69.0,ADHD-Combined,1
+2535204,OHSU,8.42,1.0,1.0,,,116.0,,70.0,76.0,ADHD-Combined,1
+2559559,OHSU,7.92,1.0,1.0,,,98.0,,65.0,57.0,ADHD-Inattentive,3
+2561174,OHSU,8.67,1.0,1.0,,,98.0,,85.0,90.0,ADHD-Combined,1
+2571197,OHSU,7.67,1.0,1.0,,,102.0,,65.0,75.0,ADHD-Combined,1
+2578455,OHSU,9.5,0.0,1.0,,,112.0,,62.0,51.0,Typically Developing Children,0
+2620872,OHSU,8.92,1.0,1.0,,,90.0,,73.0,76.0,ADHD-Combined,1
+2790141,OHSU,9.0,0.0,1.0,,,112.0,,68.0,47.0,ADHD-Inattentive,3
+2845989,OHSU,7.67,0.0,1.0,,,102.0,,59.0,54.0,ADHD-Inattentive,3
+2920716,OHSU,7.5,1.0,1.0,,,120.0,,40.0,40.0,Typically Developing Children,0
+2929195,OHSU,9.58,1.0,1.0,,,124.0,,70.0,79.0,ADHD-Hyperactive/Impulsive,2
+2947936,OHSU,8.5,1.0,1.0,,,124.0,,55.0,57.0,Typically Developing Children,0
+2959809,OHSU,9.08,0.0,1.0,,,100.0,,55.0,50.0,Typically Developing Children,0
+3048401,OHSU,11.58,0.0,1.0,,,110.0,,40.0,44.0,Typically Developing Children,0
+3051944,OHSU,11.75,1.0,1.0,,,100.0,,46.0,53.0,Typically Developing Children,0
+3052540,OHSU,9.17,1.0,1.0,,,114.0,,67.0,60.0,ADHD-Combined,1
+3162671,OHSU,8.5,1.0,1.0,,,136.0,,54.0,47.0,Typically Developing Children,0
+3206978,OHSU,8.25,0.0,1.0,,,122.0,,45.0,48.0,Typically Developing Children,0
+3212875,OHSU,8.67,0.0,1.0,,,134.0,,42.0,41.0,Typically Developing Children,0
+3244985,OHSU,7.17,1.0,1.0,,,116.0,,40.0,40.0,Typically Developing Children,0
+3286474,OHSU,8.08,0.0,1.0,,,104.0,,59.0,78.0,ADHD-Hyperactive/Impulsive,2
+3302025,OHSU,9.0,1.0,1.0,,,120.0,,44.0,41.0,Typically Developing Children,0
+3358877,OHSU,8.5,0.0,1.0,,,108.0,,90.0,90.0,ADHD-Combined,1
+3466651,OHSU,8.08,1.0,1.0,,,108.0,,84.0,78.0,ADHD-Combined,1
+3470141,OHSU,8.5,1.0,1.0,,,104.0,,82.0,90.0,ADHD-Combined,1
+3560456,OHSU,7.83,0.0,1.0,,,126.0,,71.0,63.0,ADHD-Combined,1
+3652932,OHSU,7.67,1.0,1.0,,,86.0,,75.0,54.0,ADHD-Inattentive,3
+3677724,OHSU,8.75,1.0,1.0,,,96.0,,63.0,57.0,ADHD-Inattentive,3
+3684229,OHSU,8.83,0.0,1.0,,,120.0,,79.0,74.0,ADHD-Inattentive,3
+3812101,OHSU,7.83,0.0,1.0,,,104.0,,56.0,75.0,Typically Developing Children,0
+3848511,OHSU,8.08,0.0,1.0,,,132.0,,45.0,41.0,Typically Developing Children,0
+3869075,OHSU,8.67,1.0,1.0,,,126.0,,41.0,47.0,Typically Developing Children,0
+3899622,OHSU,8.25,0.0,1.0,,,112.0,,56.0,41.0,Typically Developing Children,0
+4016887,OHSU,9.08,1.0,1.0,,,126.0,,70.0,69.0,ADHD-Combined,1
+4046678,OHSU,8.58,0.0,1.0,,,132.0,,42.0,60.0,Typically Developing Children,0
+4072305,OHSU,9.25,0.0,1.0,,,106.0,,79.0,54.0,ADHD-Inattentive,3
+4103874,OHSU,7.33,0.0,1.0,,,108.0,,52.0,45.0,Typically Developing Children,0
+4219416,OHSU,8.25,0.0,1.0,,,114.0,,52.0,48.0,Typically Developing Children,0
+4529116,OHSU,8.42,0.0,1.0,,,116.0,,45.0,45.0,Typically Developing Children,0
+5302451,OHSU,11.33,1.0,1.0,,,114.0,,80.0,70.0,ADHD-Inattentive,3
+6592761,OHSU,7.58,1.0,1.0,,,140.0,,40.0,40.0,Typically Developing Children,0
+6953386,OHSU,11.83,1.0,1.0,,,132.0,,73.0,90.0,ADHD-Combined,1
+7333005,OHSU,9.0,1.0,1.0,,,108.0,,85.0,76.0,ADHD-Combined,1
+8064456,OHSU,9.25,0.0,1.0,,,118.0,,48.0,47.0,Typically Developing Children,0
+8218392,OHSU,8.33,1.0,1.0,,,104.0,,59.0,42.0,Typically Developing Children,0
+8720244,OHSU,10.33,0.0,1.0,,,82.0,,68.0,60.0,ADHD-Inattentive,3
+9499804,OHSU,8.17,1.0,1.0,,,126.0,,43.0,42.0,Typically Developing Children,0
+1038415,Peking_1,14.92,1.0,1.0,109.0,103.0,107.0,52.0,34.0,18.0,ADHD-Inattentive,3
+1201251,Peking_1,12.33,1.0,1.0,115.0,103.0,110.0,49.0,28.0,21.0,ADHD-Inattentive,3
+1245758,Peking_1,8.58,0.0,1.0,121.0,88.0,106.0,35.0,20.0,15.0,Typically Developing Children,0
+1253411,Peking_1,8.08,1.0,1.0,119.0,106.0,114.0,35.0,19.0,16.0,Typically Developing Children,0
+1419103,Peking_1,9.92,0.0,1.0,124.0,76.0,102.0,41.0,22.0,19.0,Typically Developing Children,0
+1517058,Peking_1,9.75,1.0,1.0,141.0,138.0,144.0,36.0,20.0,16.0,Typically Developing Children,0
+1581470,Peking_1,8.83,1.0,1.0,111.0,123.0,118.0,41.0,26.0,15.0,Typically Developing Children,0
+1784368,Peking_1,8.92,1.0,1.0,136.0,89.0,116.0,36.0,20.0,16.0,ADHD-Inattentive,3
+1849382,Peking_1,11.67,1.0,1.0,140.0,114.0,131.0,35.0,17.0,18.0,Typically Developing Children,0
+1854691,Peking_1,8.83,0.0,1.0,117.0,108.0,114.0,34.0,23.0,11.0,Typically Developing Children,0
+1883688,Peking_1,9.08,0.0,1.0,112.0,83.0,98.0,45.0,10.0,35.0,ADHD-Inattentive,3
+1951511,Peking_1,11.92,0.0,1.0,126.0,111.0,121.0,25.0,15.0,10.0,Typically Developing Children,0
+1985430,Peking_1,11.92,0.0,1.0,146.0,124.0,140.0,35.0,19.0,16.0,Typically Developing Children,0
+2024999,Peking_1,10.33,1.0,1.0,117.0,98.0,109.0,49.0,31.0,18.0,ADHD-Combined,1
+2051479,Peking_1,13.75,0.0,1.0,109.0,104.0,108.0,44.0,23.0,21.0,Typically Developing Children,0
+2101067,Peking_1,15.17,0.0,1.0,117.0,98.0,109.0,28.0,19.0,9.0,Typically Developing Children,0
+2275786,Peking_1,9.5,1.0,1.0,112.0,108.0,111.0,36.5,16.0,20.5,Typically Developing Children,0
+2342030,Peking_1,10.17,0.0,1.0,111.0,120.0,117.0,31.0,18.0,13.0,Typically Developing Children,0
+2380326,Peking_1,9.58,0.0,1.0,103.0,100.0,102.0,39.5,25.5,14.0,ADHD-Inattentive,3
+2380967,Peking_1,10.0,1.0,1.0,109.0,115.0,113.0,47.0,31.0,16.0,ADHD-Inattentive,3
+2411995,Peking_1,9.75,1.0,1.0,107.0,94.0,101.0,21.0,10.0,11.0,Typically Developing Children,0
+2443191,Peking_1,8.92,1.0,1.0,99.0,71.0,84.0,36.0,18.0,18.0,Typically Developing Children,0
+2488729,Peking_1,13.75,0.0,1.0,113.0,103.0,109.0,23.0,11.0,12.0,Typically Developing Children,0
+2505328,Peking_1,8.83,0.0,1.0,83.0,85.0,82.0,41.0,32.0,9.0,ADHD-Inattentive,3
+2511886,Peking_1,8.33,1.0,1.0,133.0,115.0,128.0,46.0,26.0,20.0,Typically Developing Children,0
+2528407,Peking_1,8.92,1.0,1.0,141.0,100.0,124.0,33.0,17.0,16.0,Typically Developing Children,0
+2591713,Peking_1,10.0,1.0,1.0,134.0,115.0,128.0,40.0,21.0,19.0,Typically Developing Children,0
+2599965,Peking_1,14.0,1.0,1.0,101.0,94.0,98.0,55.0,26.0,29.0,ADHD-Combined,1
+2628237,Peking_1,13.0,0.0,1.0,90.0,106.0,97.0,57.0,33.0,24.0,ADHD-Inattentive,3
+2872641,Peking_1,8.5,0.0,1.0,109.0,120.0,116.0,31.0,22.0,9.0,Typically Developing Children,0
+3107623,Peking_1,11.92,0.0,1.0,121.0,114.0,120.0,31.0,15.0,16.0,Typically Developing Children,0
+3124419,Peking_1,8.75,1.0,1.0,128.0,85.0,109.0,46.0,24.0,22.0,ADHD-Combined,1
+3169448,Peking_1,11.0,1.0,1.0,104.0,111.0,108.0,44.0,23.0,21.0,ADHD-Inattentive,3
+3313497,Peking_1,9.33,1.0,1.0,111.0,109.0,111.0,52.0,28.0,24.0,ADHD-Combined,1
+3320367,Peking_1,10.67,1.0,1.0,126.0,109.0,120.0,32.0,18.0,14.0,Typically Developing Children,0
+3348989,Peking_1,8.33,0.0,1.0,126.0,97.0,114.0,29.0,18.0,11.0,Typically Developing Children,0
+3378296,Peking_1,9.83,1.0,1.0,141.0,112.0,131.0,59.0,28.0,31.0,ADHD-Combined,1
+3407871,Peking_1,13.33,1.0,1.0,100.0,98.0,99.0,38.0,24.0,14.0,ADHD-Inattentive,3
+3504058,Peking_1,13.17,1.0,1.0,115.0,100.0,109.0,47.0,30.0,17.0,ADHD-Inattentive,3
+3520880,Peking_1,9.83,1.0,1.0,140.0,135.0,142.0,54.0,29.0,25.0,ADHD-Combined,1
+3559087,Peking_1,12.58,1.0,1.0,108.0,104.0,107.0,46.0,20.0,26.0,ADHD-Hyperactive/Impulsive,2
+3605062,Peking_1,8.58,0.0,1.0,130.0,100.0,118.0,40.0,17.0,23.0,Typically Developing Children,0
+3767334,Peking_1,8.33,1.0,1.0,112.0,104.0,109.0,51.0,26.0,25.0,ADHD-Inattentive,3
+3834703,Peking_1,12.92,1.0,1.0,112.0,101.0,108.0,42.0,24.0,18.0,ADHD-Combined,1
+4125514,Peking_1,9.17,1.0,,136.0,100.0,121.0,30.0,15.0,15.0,Typically Developing Children,0
+6550938,Peking_1,11.5,1.0,1.0,146.0,112.0,134.0,34.0,17.0,17.0,Typically Developing Children,0
+7591533,Peking_1,12.42,1.0,1.0,97.0,76.0,86.0,56.0,34.0,22.0,ADHD-Combined,1
+7947495,Peking_1,9.17,0.0,1.0,113.0,111.0,113.0,,,,Typically Developing Children,0
+8463326,Peking_1,12.67,0.0,1.0,108.0,94.0,102.0,58.0,32.0,36.0,ADHD-Inattentive,3
+9190596,Peking_1,12.5,1.0,1.0,134.0,114.0,128.0,49.0,25.0,24.0,ADHD-Inattentive,3
+9744150,Peking_1,9.5,1.0,1.0,117.0,104.0,113.0,50.0,27.0,23.0,ADHD-Combined,1
+1056121,Peking_1,13.92,1.0,1.0,126.0,136.0,135.0,30.0,15.0,15.0,Typically Developing Children,0
+1113498,Peking_1,14.83,0.0,1.0,125.0,135.0,133.0,20.0,11.0,9.0,Typically Developing Children,0
+1133221,Peking_1,12.33,1.0,1.0,116.0,108.0,113.0,64.0,32.0,32.0,ADHD-Combined,1
+1139030,Peking_1,11.33,0.0,1.0,90.0,86.0,87.0,32.0,18.0,14.0,Typically Developing Children,0
+1186237,Peking_1,13.92,1.0,1.0,112.0,103.0,109.0,48.0,31.0,17.0,ADHD-Inattentive,3
+1240299,Peking_1,9.5,1.0,1.0,95.0,100.0,97.0,48.0,23.0,25.0,ADHD-Combined,1
+1258069,Peking_1,9.92,0.0,1.0,113.0,117.0,117.0,21.0,10.0,11.0,Typically Developing Children,0
+1282248,Peking_1,10.58,1.0,1.0,125.0,86.0,108.0,42.0,30.0,12.0,ADHD-Inattentive,3
+1302449,Peking_1,8.58,0.0,1.0,126.0,108.0,120.0,21.0,11.0,10.0,Typically Developing Children,0
+1391181,Peking_1,9.83,0.0,1.0,125.0,118.0,124.0,,,,Typically Developing Children,0
+1408093,Peking_1,11.92,1.0,1.0,140.0,104.0,126.0,23.0,12.0,11.0,Typically Developing Children,0
+1469171,Peking_1,11.58,0.0,1.0,134.0,114.0,128.0,,,,Typically Developing Children,0
+1561488,Peking_1,10.92,0.0,1.0,83.0,97.0,88.0,46.0,25.0,21.0,ADHD-Inattentive,3
+1686092,Peking_1,9.67,0.0,1.0,112.0,112.0,113.0,27.0,14.0,13.0,Typically Developing Children,0
+1689948,Peking_1,11.75,0.0,1.0,132.0,117.0,128.0,27.0,13.0,14.0,Typically Developing Children,0
+1791543,Peking_1,9.33,0.0,1.0,130.0,108.0,123.0,66.0,34.0,32.0,ADHD-Inattentive,3
+1805037,Peking_1,10.08,0.0,1.0,101.0,104.0,103.0,33.0,22.0,11.0,Typically Developing Children,0
+1875711,Peking_1,9.75,0.0,1.0,109.0,106.0,109.0,33.0,16.0,17.0,Typically Developing Children,0
+1879542,Peking_1,13.58,1.0,1.0,121.0,108.0,117.0,41.0,18.5,22.5,Typically Developing Children,0
+1912810,Peking_1,10.33,0.0,1.0,130.0,118.0,128.0,,,,Typically Developing Children,0
+1947991,Peking_1,9.42,1.0,1.0,82.0,85.0,81.0,45.0,26.0,19.0,ADHD-Inattentive,3
+2081754,Peking_1,12.17,0.0,1.0,130.0,91.0,113.0,,,,Typically Developing Children,0
+2106109,Peking_1,9.92,0.0,1.0,129.0,115.0,125.0,34.0,17.0,17.0,Typically Developing Children,0
+2123983,Peking_1,11.67,0.0,1.0,119.0,108.0,115.0,33.0,17.0,16.0,Typically Developing Children,0
+2174595,Peking_1,9.83,1.0,1.0,101.0,114.0,108.0,68.0,32.0,36.0,ADHD-Combined,1
+2196753,Peking_1,10.33,1.0,1.0,97.0,103.0,100.0,44.0,26.0,18.0,ADHD-Inattentive,3
+2240562,Peking_1,11.83,0.0,1.0,115.0,115.0,117.0,20.0,11.0,9.0,Typically Developing Children,0
+2249443,Peking_1,12.0,0.0,1.0,113.0,111.0,113.0,32.0,15.0,17.0,Typically Developing Children,0
+2266806,Peking_1,11.25,1.0,1.0,128.0,123.0,128.0,21.0,9.0,12.0,Typically Developing Children,0
+2367157,Peking_1,12.08,1.0,1.0,92.0,89.0,90.0,67.0,34.0,33.0,ADHD-Combined,1
+2408774,Peking_1,13.08,0.0,1.0,130.0,129.0,133.0,22.0,12.0,10.0,Typically Developing Children,0
+2427408,Peking_1,14.08,0.0,1.0,128.0,101.0,117.0,24.0,12.0,12.0,Typically Developing Children,0
+2535087,Peking_1,13.33,1.0,-1.0,115.0,118.0,118.0,27.0,14.0,13.0,Typically Developing Children,0
+2538839,Peking_1,8.92,0.0,1.0,119.0,100.0,111.0,29.0,16.0,13.0,Typically Developing Children,0
+2697768,Peking_1,12.58,0.0,1.0,96.0,80.0,87.0,44.0,26.0,18.0,ADHD-Inattentive,3
+2703336,Peking_1,11.5,0.0,1.0,123.0,120.0,124.0,25.0,12.0,13.0,Typically Developing Children,0
+2714224,Peking_1,10.0,0.0,1.0,101.0,100.0,101.0,24.0,12.0,12.0,Typically Developing Children,0
+2833684,Peking_1,10.42,1.0,1.0,138.0,135.0,141.0,36.0,20.0,16.0,Typically Developing Children,0
+2897046,Peking_1,9.17,0.0,1.0,113.0,83.0,99.0,,,,ADHD-Inattentive,3
+2910270,Peking_1,13.83,1.0,1.0,130.0,120.0,128.0,,,,ADHD-Inattentive,3
+3004580,Peking_1,14.0,1.0,1.0,116.0,97.0,108.0,24.0,14.0,10.0,Typically Developing Children,0
+3086074,Peking_1,11.5,1.0,1.0,121.0,124.0,125.0,36.0,20.0,16.0,Typically Developing Children,0
+3212536,Peking_1,12.17,1.0,1.0,119.0,114.0,118.0,29.0,16.0,13.0,Typically Developing Children,0
+3233028,Peking_1,10.42,0.0,1.0,112.0,115.0,115.0,21.0,12.0,9.0,Typically Developing Children,0
+3239413,Peking_1,9.25,0.0,1.0,142.0,104.0,128.0,21.0,12.0,9.0,Typically Developing Children,0
+3262042,Peking_1,9.75,0.0,1.0,134.0,139.0,141.0,31.0,15.0,16.0,Typically Developing Children,0
+3269608,Peking_1,12.08,1.0,1.0,125.0,114.0,122.0,,,,Typically Developing Children,0
+3306863,Peking_1,8.58,0.0,1.0,104.0,114.0,109.0,44.0,22.0,22.0,Typically Developing Children,0
+3390312,Peking_1,10.33,1.0,1.0,112.0,54.0,83.0,54.0,29.0,25.0,ADHD-Inattentive,3
+3554582,Peking_1,10.75,0.0,1.0,125.0,132.0,131.0,34.0,19.0,15.0,Typically Developing Children,0
+3587000,Peking_1,9.92,0.0,1.0,121.0,136.0,131.0,27.0,17.0,10.0,Typically Developing Children,0
+3593327,Peking_1,10.0,1.0,1.0,126.0,86.0,109.0,25.0,14.0,11.0,Typically Developing Children,0
+3672854,Peking_1,8.42,0.0,1.0,133.0,95.0,117.0,38.0,21.0,17.0,Typically Developing Children,0
+3707771,Peking_1,10.42,1.0,1.0,92.0,82.0,86.0,27.0,18.0,9.0,Typically Developing Children,0
+3732101,Peking_1,10.42,0.0,1.0,117.0,94.0,107.0,43.0,22.0,21.0,Typically Developing Children,0
+3739175,Peking_1,10.83,0.0,1.0,104.0,111.0,108.0,25.0,12.0,13.0,Typically Developing Children,0
+3809753,Peking_1,9.08,0.0,1.0,116.0,111.0,112.0,36.0,18.0,18.0,Typically Developing Children,0
+3889095,Peking_1,11.92,1.0,1.0,126.0,108.0,120.0,28.5,16.5,12.0,Typically Developing Children,0
+3967265,Peking_1,13.42,0.0,1.0,116.0,118.0,119.0,20.0,9.0,11.0,Typically Developing Children,0
+3976121,Peking_1,11.0,1.0,1.0,123.0,94.0,110.0,43.0,24.0,19.0,ADHD-Combined,1
+3983607,Peking_1,9.67,1.0,1.0,76.0,103.0,87.0,48.0,25.0,23.0,ADHD-Combined,1
+4028266,Peking_1,9.25,1.0,1.0,105.0,91.0,98.0,48.0,27.0,21.0,ADHD-Inattentive,3
+4053836,Peking_1,9.92,0.0,1.0,144.0,132.0,143.0,26.0,12.0,14.0,Typically Developing Children,0
+4091983,Peking_1,12.17,0.0,1.0,101.0,94.0,98.0,49.0,29.0,20.0,ADHD-Inattentive,3
+4095748,Peking_1,10.5,1.0,1.0,109.0,101.0,106.0,,,,ADHD-Combined,1
+4256491,Peking_1,12.0,0.0,1.0,99.0,112.0,106.0,22.0,12.0,10.0,Typically Developing Children,0
+4334113,Peking_1,14.58,1.0,1.0,97.0,101.0,99.0,49.0,25.0,24.0,ADHD-Inattentive,3
+4383707,Peking_1,9.67,0.0,1.0,101.0,103.0,102.0,24.0,12.0,12.0,Typically Developing Children,0
+4475709,Peking_1,9.58,0.0,1.0,121.0,114.0,120.0,,,,Typically Developing Children,0
+4921428,Peking_1,9.58,1.0,1.0,140.0,126.0,137.0,35.0,15.0,20.0,Typically Developing Children,0
+5150328,Peking_1,15.92,0.0,1.0,90.0,85.0,86.0,56.0,28.0,28.0,ADHD-Inattentive,3
+5193577,Peking_1,9.0,0.0,1.0,86.0,80.0,81.0,40.0,27.0,13.0,ADHD-Inattentive,3
+5600820,Peking_1,11.92,0.0,1.0,121.0,120.0,123.0,25.0,14.0,11.0,Typically Developing Children,0
+6187322,Peking_1,9.92,0.0,1.0,107.0,124.0,117.0,35.0,17.0,18.0,Typically Developing Children,0
+7093319,Peking_1,11.42,1.0,1.0,130.0,127.0,132.0,,,,Typically Developing Children,0
+7135128,Peking_1,13.92,0.0,1.0,100.0,71.0,85.0,21.0,11.0,10.0,Typically Developing Children,0
+7390867,Peking_1,17.33,1.0,1.0,105.0,104.0,105.0,37.0,28.0,9.0,ADHD-Inattentive,3
+8328877,Peking_1,13.75,0.0,1.0,88.0,77.0,81.0,,,,Typically Developing Children,0
+8838009,Peking_1,14.25,0.0,1.0,91.0,111.0,100.0,19.0,10.0,9.0,Typically Developing Children,0
+9093997,Peking_1,11.58,0.0,1.0,123.0,111.0,119.0,23.0,14.0,9.0,Typically Developing Children,0
+9210521,Peking_1,9.25,1.0,1.0,97.0,89.0,93.0,49.0,30.0,19.0,ADHD-Inattentive,3
+9221927,Peking_1,11.83,1.0,1.0,129.0,120.0,128.0,31.0,15.0,16.0,Typically Developing Children,0
+9783279,Peking_1,12.75,0.0,1.0,128.0,126.0,130.0,35.0,17.0,18.0,Typically Developing Children,0
+9887336,Peking_1,11.33,1.0,1.0,128.0,135.0,135.0,24.0,13.0,11.0,Typically Developing Children,0
+9890726,Peking_1,9.25,0.0,1.0,125.0,103.0,117.0,,,,Typically Developing Children,0
+3655623,Peking_2,13.83,1.0,1.0,120.0,123.0,124.0,18.0,9.0,9.0,Typically Developing Children,0
+3248920,Peking_2,12.17,1.0,1.0,,,,24.0,14.0,10.0,Typically Developing Children,0
+2659769,Peking_2,14.25,1.0,1.0,132.0,111.0,124.0,,,,Typically Developing Children,0
+9640133,Peking_2,13.75,1.0,1.0,126.0,123.0,128.0,30.0,18.0,12.0,Typically Developing Children,0
+4055710,Peking_2,13.33,1.0,1.0,124.0,139.0,133.0,,,,ADHD-Inattentive,3
+1050975,Peking_2,13.58,1.0,1.0,125.0,135.0,133.0,28.0,17.0,11.0,Typically Developing Children,0
+1809715,Peking_2,13.5,1.0,1.0,112.0,95.0,105.0,,,,ADHD-Inattentive,3
+1916266,Peking_2,13.17,1.0,1.0,124.0,109.0,119.0,29.0,20.0,9.0,Typically Developing Children,0
+1117299,Peking_2,13.5,1.0,1.0,119.0,124.0,124.0,29.0,19.0,10.0,Typically Developing Children,0
+2559537,Peking_2,11.17,1.0,1.0,130.0,123.0,130.0,30.0,13.0,17.0,Typically Developing Children,0
+2296326,Peking_2,12.17,1.0,1.0,105.0,97.0,102.0,21.0,12.0,9.0,Typically Developing Children,0
+7407032,Peking_2,13.42,1.0,1.0,126.0,111.0,121.0,26.0,16.0,10.0,Typically Developing Children,0
+3157406,Peking_2,14.0,1.0,1.0,101.0,103.0,102.0,27.0,16.0,11.0,Typically Developing Children,0
+3994098,Peking_2,12.75,1.0,1.0,121.0,104.0,115.0,27.0,16.0,11.0,Typically Developing Children,0
+3561920,Peking_2,13.75,1.0,1.0,126.0,114.0,123.0,,,,ADHD-Combined,1
+2140063,Peking_2,9.42,1.0,1.0,141.0,124.0,137.0,22.0,13.0,9.0,Typically Developing Children,0
+3610134,Peking_2,10.83,1.0,1.0,117.0,85.0,102.0,37.0,14.0,23.0,Typically Developing Children,0
+3494778,Peking_2,9.17,1.0,1.0,158.0,135.0,153.0,31.0,14.0,17.0,Typically Developing Children,0
+2033178,Peking_2,11.33,1.0,1.0,130.0,127.0,132.0,,,,Typically Developing Children,0
+1562298,Peking_2,9.58,1.0,1.0,109.0,115.0,113.0,33.0,14.0,19.0,Typically Developing Children,0
+1093743,Peking_2,11.92,1.0,1.0,125.0,120.0,125.0,20.0,11.0,9.0,Typically Developing Children,0
+1177160,Peking_2,10.5,0.0,1.0,142.0,124.0,138.0,23.0,13.0,10.0,Typically Developing Children,0
+1860323,Peking_2,8.75,1.0,1.0,129.0,127.0,131.0,34.0,14.0,20.0,Typically Developing Children,0
+1494102,Peking_2,10.33,1.0,1.0,137.0,135.0,140.0,32.5,14.5,18.0,Typically Developing Children,0
+2498847,Peking_2,9.75,1.0,1.0,120.0,101.0,113.0,30.0,19.0,11.0,Typically Developing Children,0
+1875013,Peking_2,9.83,1.0,1.0,120.0,135.0,130.0,32.0,16.0,16.0,Typically Developing Children,0
+1068505,Peking_2,10.25,1.0,1.0,111.0,121.0,117.0,29.0,13.0,16.0,Typically Developing Children,0
+3993793,Peking_2,10.33,1.0,1.0,128.0,112.0,123.0,36.0,20.0,16.0,Typically Developing Children,0
+2310449,Peking_2,10.33,1.0,1.0,125.0,108.0,119.0,33.0,21.0,12.0,Typically Developing Children,0
+3308331,Peking_2,9.08,1.0,1.0,111.0,111.0,112.0,25.0,13.0,12.0,Typically Developing Children,0
+4265987,Peking_2,10.08,1.0,1.0,134.0,109.0,125.0,31.5,17.5,14.0,Typically Developing Children,0
+3562883,Peking_2,11.25,1.0,1.0,115.0,104.0,111.0,26.0,13.0,13.0,Typically Developing Children,0
+9578631,Peking_2,14.33,1.0,1.0,120.0,111.0,117.0,22.0,12.0,10.0,Typically Developing Children,0
+2377207,Peking_2,13.83,1.0,1.0,84.0,106.0,94.0,28.0,17.0,11.0,Typically Developing Children,0
+7011503,Peking_2,13.33,1.0,1.0,124.0,114.0,121.0,,,,Typically Developing Children,0
+8278680,Peking_2,13.25,1.0,1.0,129.0,96.0,114.0,57.0,32.0,25.0,ADHD-Inattentive,3
+4075719,Peking_2,13.08,1.0,1.0,128.0,95.0,114.0,65.0,35.0,30.0,ADHD-Combined,1
+2737106,Peking_2,14.17,1.0,1.0,105.0,83.0,95.0,54.0,30.0,24.0,ADHD-Inattentive,3
+1159908,Peking_2,15.08,1.0,1.0,111.0,126.0,120.0,56.0,31.0,25.0,ADHD-Combined,1
+4053388,Peking_2,11.08,1.0,1.0,75.0,101.0,86.0,65.0,32.0,33.0,ADHD-Combined,1
+7689953,Peking_2,13.5,1.0,1.0,90.0,92.0,90.0,42.0,26.0,16.0,ADHD-Inattentive,3
+2884672,Peking_2,12.83,1.0,1.0,117.0,100.0,110.0,41.0,26.0,15.0,ADHD-Inattentive,3
+2601519,Peking_2,13.83,1.0,1.0,123.0,92.0,109.0,39.0,24.0,15.0,ADHD-Inattentive,3
+2529026,Peking_2,13.33,1.0,1.0,117.0,86.0,103.0,50.0,28.0,22.0,ADHD-Inattentive,3
+6500128,Peking_2,11.33,1.0,-1.0,91.0,101.0,95.0,63.0,32.0,31.0,ADHD-Inattentive,3
+1628610,Peking_2,14.92,1.0,1.0,120.0,114.0,119.0,52.0,30.0,22.0,ADHD-Combined,1
+3691107,Peking_2,9.67,1.0,1.0,149.0,88.0,123.0,62.0,35.0,27.0,ADHD-Combined,1
+4221029,Peking_2,9.67,1.0,1.0,134.0,127.0,135.0,61.0,33.0,28.0,ADHD-Combined,1
+3856956,Peking_2,13.75,1.0,1.0,124.0,106.0,117.0,47.0,26.0,21.0,ADHD-Inattentive,3
+1643780,Peking_2,10.0,1.0,1.0,119.0,103.0,113.0,61.0,30.0,31.0,ADHD-Combined,1
+3910672,Peking_2,10.08,1.0,1.0,140.0,97.0,122.0,57.0,30.0,27.0,ADHD-Combined,1
+3194757,Peking_2,12.92,1.0,1.0,97.0,92.0,95.0,58.0,31.0,27.0,ADHD-Inattentive,3
+2141250,Peking_2,12.83,1.0,1.0,133.0,119.0,129.0,39.0,25.0,14.0,ADHD-Inattentive,3
+9002207,Peking_2,11.17,1.0,-1.0,117.0,111.0,116.0,52.0,24.0,28.0,ADHD-Combined,1
+3446674,Peking_2,14.58,1.0,1.0,124.0,98.0,113.0,54.0,28.0,26.0,ADHD-Inattentive,3
+2031422,Peking_2,10.92,1.0,1.0,136.0,109.0,126.0,41.0,28.0,13.0,ADHD-Inattentive,3
+4073815,Peking_2,9.83,1.0,1.0,113.0,112.0,114.0,53.0,28.0,25.0,ADHD-Inattentive,3
+1341865,Peking_2,9.25,1.0,1.0,126.0,100.0,116.0,58.0,31.0,27.0,ADHD-Combined,1
+7253183,Peking_2,13.17,1.0,1.0,109.0,95.0,103.0,41.0,25.0,16.0,ADHD-Inattentive,3
+5993008,Peking_2,12.25,1.0,1.0,104.0,91.0,98.0,44.0,29.0,15.0,ADHD-Inattentive,3
+4225073,Peking_2,10.33,1.0,1.0,90.0,91.0,89.0,50.0,29.0,21.0,ADHD-Inattentive,3
+1094669,Peking_2,12.42,1.0,1.0,125.0,92.0,111.0,60.0,32.0,28.0,ADHD-Combined,1
+2950754,Peking_2,13.33,1.0,1.0,137.0,109.0,127.0,51.0,22.0,29.0,ADHD-Combined,1
+2207418,Peking_2,13.17,1.0,1.0,107.0,87.0,97.0,46.0,27.0,19.0,ADHD-Combined,1
+2919220,Peking_2,13.58,1.0,1.0,114.0,106.0,111.0,45.0,28.0,17.0,ADHD-Inattentive,3
+3827352,Peking_2,15.83,1.0,1.0,116.0,112.0,116.0,35.0,20.0,15.0,ADHD-Inattentive,3
+3205761,Peking_2,14.58,1.0,1.0,126.0,80.0,106.0,65.0,30.0,35.0,ADHD-Combined,1
+1050345,Peking_3,12.67,1.0,1.0,124.0,127.0,128.0,24.0,12.0,12.0,Typically Developing Children,0
+1132854,Peking_3,13.92,1.0,1.0,120.0,126.0,125.0,28.0,15.0,13.0,Typically Developing Children,0
+1356553,Peking_3,11.75,1.0,1.0,119.0,98.0,109.0,56.0,30.0,26.0,ADHD-Combined,1
+1399863,Peking_3,12.83,1.0,1.0,103.0,85.0,94.0,64.0,29.0,35.0,ADHD-Combined,1
+1404738,Peking_3,12.58,1.0,1.0,121.0,115.0,120.0,21.0,9.0,12.0,Typically Developing Children,0
+1411536,Peking_3,13.17,1.0,1.0,114.0,106.0,112.0,41.0,24.0,17.0,Typically Developing Children,0
+1662160,Peking_3,12.58,1.0,1.0,123.0,88.0,107.0,30.0,21.0,9.0,Typically Developing Children,0
+1771270,Peking_3,14.42,1.0,1.0,84.0,100.0,91.0,36.0,23.0,13.0,ADHD-Inattentive,3
+1794770,Peking_3,11.75,1.0,1.0,87.0,85.0,84.0,39.0,24.0,15.0,Typically Developing Children,0
+1843546,Peking_3,14.08,1.0,1.0,86.0,85.0,83.0,,,,ADHD-Inattentive,3
+2107404,Peking_3,13.08,1.0,1.0,124.0,91.0,109.0,31.0,17.0,14.0,Typically Developing Children,0
+2208591,Peking_3,12.5,1.0,1.0,113.0,109.0,113.0,23.0,13.0,10.0,Typically Developing Children,0
+2228148,Peking_3,13.75,1.0,1.0,116.0,117.0,118.0,57.0,33.0,24.0,ADHD-Combined,1
+2268253,Peking_3,14.83,1.0,1.0,130.0,112.0,124.0,,,,Typically Developing Children,0
+2276801,Peking_3,13.0,1.0,1.0,124.0,92.0,110.0,37.0,24.0,13.0,ADHD-Inattentive,3
+2493190,Peking_3,13.33,1.0,1.0,123.0,110.0,119.0,27.0,13.0,14.0,Typically Developing Children,0
+2524687,Peking_3,14.33,1.0,1.0,101.0,108.0,105.0,46.0,25.0,21.0,ADHD-Inattentive,3
+2780647,Peking_3,13.58,1.0,1.0,95.0,111.0,102.0,47.0,29.0,18.0,ADHD-Combined,1
+2907951,Peking_3,16.0,1.0,1.0,107.0,98.0,103.0,37.0,20.0,17.0,ADHD-Inattentive,3
+2940712,Peking_3,13.08,1.0,1.0,124.0,73.0,110.0,36.0,22.0,14.0,ADHD-Inattentive,3
+2984158,Peking_3,14.17,1.0,1.0,99.0,115.0,107.0,57.0,28.0,29.0,ADHD-Inattentive,3
+3224401,Peking_3,12.92,1.0,1.0,117.0,100.0,110.0,25.0,14.0,11.0,Typically Developing Children,0
+3277313,Peking_3,12.33,1.0,1.0,97.0,121.0,109.0,25.0,13.0,12.0,Typically Developing Children,0
+3291029,Peking_3,14.83,1.0,1.0,90.0,86.0,87.0,66.0,36.0,30.0,ADHD-Inattentive,3
+3385520,Peking_3,13.5,1.0,1.0,104.0,123.0,114.0,41.0,25.0,16.0,Typically Developing Children,0
+3473830,Peking_3,12.67,1.0,1.0,128.0,121.0,128.0,26.0,14.0,12.0,Typically Developing Children,0
+3624598,Peking_3,14.58,1.0,1.0,140.0,121.0,135.0,21.0,9.0,12.0,Typically Developing Children,0
+3672300,Peking_3,14.0,1.0,1.0,117.0,120.0,120.0,51.0,30.0,21.0,ADHD-Inattentive,3
+3712305,Peking_3,11.0,1.0,1.0,104.0,101.0,103.0,56.0,28.0,28.0,ADHD-Inattentive,3
+3803759,Peking_3,13.17,1.0,1.0,111.0,79.0,95.0,51.0,35.0,16.0,ADHD-Inattentive,3
+3870624,Peking_3,11.0,1.0,1.0,119.0,111.0,117.0,50.0,26.0,24.0,ADHD-Combined,1
+3930512,Peking_3,12.58,1.0,1.0,124.0,123.0,126.0,25.0,15.0,10.0,Typically Developing Children,0
+4006710,Peking_3,14.0,1.0,1.0,106.0,83.0,92.0,50.0,29.0,21.0,ADHD-Inattentive,3
+4048810,Peking_3,14.67,1.0,1.0,120.0,109.0,117.0,,,,Typically Developing Children,0
+4136226,Peking_3,11.25,1.0,1.0,112.0,118.0,117.0,,,,Typically Developing Children,0
+4241194,Peking_3,11.67,1.0,1.0,123.0,76.0,101.0,47.0,23.0,24.0,ADHD-Combined,1
+5575344,Peking_3,13.75,1.0,1.0,116.0,103.0,111.0,30.0,17.0,13.0,Typically Developing Children,0
+5669389,Peking_3,13.75,1.0,1.0,120.0,97.0,110.0,24.0,15.0,9.0,Typically Developing Children,0
+6383713,Peking_3,11.75,1.0,1.0,115.0,91.0,104.0,61.0,29.0,32.0,ADHD-Combined,1
+6477085,Peking_3,13.0,1.0,1.0,115.0,112.0,115.0,25.0,13.0,12.0,Typically Developing Children,0
+7994085,Peking_3,14.92,1.0,1.0,89.0,86.0,86.0,38.0,23.0,15.0,Typically Developing Children,0
+8191384,Peking_3,13.42,1.0,1.0,104.0,81.0,92.0,21.0,11.0,10.0,Typically Developing Children,0
+25000,Pittsburgh,15.29,1.0,1.0,110.0,106.0,109.0,,,,Typically Developing Children,0
+25001,Pittsburgh,14.53,0.0,1.0,93.0,86.0,87.0,,,,Typically Developing Children,0
+25002,Pittsburgh,17.03,1.0,1.0,99.0,107.0,104.0,,,,ADHD-Inattentive,3
+25003,Pittsburgh,14.4,1.0,1.0,116.0,101.0,109.0,,,,Typically Developing Children,0
+25008,Pittsburgh,15.9,1.0,1.0,127.0,105.0,117.0,,,,ADHD-Inattentive,3
+25009,Pittsburgh,13.87,1.0,1.0,135.0,119.0,130.0,,,,Typically Developing Children,0
+25012,Pittsburgh,15.04,0.0,1.0,95.0,88.0,90.0,,,,ADHD-Inattentive,3
+25013,Pittsburgh,13.64,1.0,1.0,114.0,109.0,113.0,,,,Typically Developing Children,0
+25014,Pittsburgh,13.72,1.0,1.0,103.0,103.0,104.0,,,,ADHD-Inattentive,3
+16058,Pittsburgh,17.01,0.0,1.0,109.0,129.0,116.0,,,,Typically Developing Children,0
+16046,Pittsburgh,14.99,0.0,1.0,116.0,129.0,117.0,,,,Typically Developing Children,0
+16060,Pittsburgh,17.16,1.0,1.0,122.0,119.0,113.0,,,,Typically Developing Children,0
+16048,Pittsburgh,15.56,1.0,1.0,109.0,102.0,103.0,,,,Typically Developing Children,0
+16029,Pittsburgh,13.11,1.0,1.0,99.0,99.0,88.0,,,,Typically Developing Children,0
+16089,Pittsburgh,20.45,0.0,1.0,108.0,125.0,115.0,,,,Typically Developing Children,0
+16004,Pittsburgh,10.49,1.0,1.0,95.0,105.0,104.0,,,,Typically Developing Children,0
+16078,Pittsburgh,18.72,1.0,1.0,110.0,119.0,124.0,,,,Typically Developing Children,0
+16073,Pittsburgh,18.48,1.0,1.0,119.0,126.0,128.0,,,,Typically Developing Children,0
+16086,Pittsburgh,18.93,1.0,1.0,108.0,102.0,95.0,,,,Typically Developing Children,0
+16072,Pittsburgh,18.43,1.0,1.0,125.0,103.0,123.0,,,,Typically Developing Children,0
+16088,Pittsburgh,19.66,0.0,1.0,117.0,118.0,120.0,,,,Typically Developing Children,0
+16012,Pittsburgh,11.41,1.0,1.0,105.0,118.0,109.0,,,,Typically Developing Children,0
+16075,Pittsburgh,18.52,0.0,1.0,108.0,99.0,105.0,,,,Typically Developing Children,0
+16041,Pittsburgh,14.82,0.0,1.0,80.0,107.0,88.0,,,,Typically Developing Children,0
+16080,Pittsburgh,18.8,0.0,1.0,,,121.0,,,,Typically Developing Children,0
+16087,Pittsburgh,18.96,1.0,1.0,,,113.0,,,,Typically Developing Children,0
+16024,Pittsburgh,12.65,0.0,1.0,103.0,109.0,117.0,,,,Typically Developing Children,0
+16043,Pittsburgh,14.85,0.0,1.0,105.0,115.0,107.0,,,,Typically Developing Children,0
+16006,Pittsburgh,10.76,1.0,1.0,,,78.0,,,,Typically Developing Children,0
+16084,Pittsburgh,18.9,1.0,1.0,110.0,118.0,118.0,,,,Typically Developing Children,0
+16082,Pittsburgh,18.85,0.0,1.0,,,118.0,,,,Typically Developing Children,0
+16034,Pittsburgh,13.87,0.0,1.0,105.0,114.0,109.0,,,,Typically Developing Children,0
+16016,Pittsburgh,11.71,1.0,1.0,113.0,119.0,108.0,,,,Typically Developing Children,0
+16005,Pittsburgh,10.57,0.0,1.0,141.0,127.0,128.0,,,,Typically Developing Children,0
+16001,Pittsburgh,10.11,1.0,1.0,88.0,131.0,106.0,,,,Typically Developing Children,0
+16017,Pittsburgh,11.75,0.0,1.0,,,111.0,,,,Typically Developing Children,0
+16026,Pittsburgh,12.88,1.0,1.0,112.0,93.0,109.0,,,,Typically Developing Children,0
+16037,Pittsburgh,14.15,1.0,1.0,109.0,129.0,117.0,,,,Typically Developing Children,0
+16053,Pittsburgh,15.92,1.0,1.0,126.0,116.0,120.0,,,,Typically Developing Children,0
+16050,Pittsburgh,15.78,1.0,1.0,,,108.0,,,,Typically Developing Children,0
+16039,Pittsburgh,14.57,1.0,1.0,116.0,100.0,110.0,,,,Typically Developing Children,0
+16013,Pittsburgh,11.53,1.0,1.0,88.0,126.0,113.0,,,,Typically Developing Children,0
+16067,Pittsburgh,17.91,0.0,-1.0,,,96.0,,,,Typically Developing Children,0
+16031,Pittsburgh,13.53,1.0,1.0,122.0,116.0,124.0,,,,Typically Developing Children,0
+16036,Pittsburgh,13.97,1.0,1.0,116.0,92.0,107.0,,,,Typically Developing Children,0
+16022,Pittsburgh,12.47,0.0,1.0,98.0,114.0,102.0,,,,Typically Developing Children,0
+16044,Pittsburgh,14.85,1.0,1.0,88.0,81.0,82.0,,,,Typically Developing Children,0
+16063,Pittsburgh,17.46,1.0,1.0,100.0,111.0,101.0,,,,Typically Developing Children,0
+16038,Pittsburgh,14.24,1.0,1.0,98.0,107.0,91.0,,,,Typically Developing Children,0
+16070,Pittsburgh,18.31,0.0,1.0,,,92.0,,,,Typically Developing Children,0
+16061,Pittsburgh,17.23,1.0,1.0,,,90.0,,,,Typically Developing Children,0
+16042,Pittsburgh,14.84,0.0,1.0,107.0,115.0,109.0,,,,Typically Developing Children,0
+16055,Pittsburgh,16.16,1.0,1.0,105.0,109.0,113.0,,,,Typically Developing Children,0
+16049,Pittsburgh,15.69,0.0,1.0,112.0,96.0,102.0,,,,Typically Developing Children,0
+16059,Pittsburgh,17.13,0.0,1.0,102.0,119.0,102.0,,,,Typically Developing Children,0
+16045,Pittsburgh,14.89,0.0,1.0,105.0,116.0,118.0,,,,Typically Developing Children,0
+16010,Pittsburgh,11.24,1.0,1.0,118.0,131.0,123.0,,,,Typically Developing Children,0
+16047,Pittsburgh,15.15,0.0,1.0,108.0,109.0,111.0,,,,Typically Developing Children,0
+16076,Pittsburgh,18.6,0.0,1.0,,,125.0,,,,Typically Developing Children,0
+16069,Pittsburgh,18.14,0.0,1.0,119.0,118.0,118.0,,,,Typically Developing Children,0
+16066,Pittsburgh,17.86,0.0,1.0,106.0,105.0,107.0,,,,Typically Developing Children,0
+16062,Pittsburgh,17.44,0.0,1.0,,,112.0,,,,Typically Developing Children,0
+16077,Pittsburgh,18.72,0.0,1.0,,,113.0,,,,Typically Developing Children,0
+16052,Pittsburgh,15.91,1.0,1.0,110.0,116.0,106.0,,,,Typically Developing Children,0
+16064,Pittsburgh,17.49,1.0,1.0,,,109.0,,,,Typically Developing Children,0
+16027,Pittsburgh,12.91,1.0,1.0,,,123.0,,,,Typically Developing Children,0
+16009,Pittsburgh,11.12,1.0,1.0,112.0,109.0,109.0,,,,Typically Developing Children,0
+16056,Pittsburgh,16.28,0.0,1.0,,,102.0,,,,Typically Developing Children,0
+16068,Pittsburgh,17.96,0.0,1.0,,,131.0,,,,Typically Developing Children,0
+16018,Pittsburgh,12.12,0.0,1.0,115.0,103.0,118.0,,,,Typically Developing Children,0
+16074,Pittsburgh,18.49,0.0,1.0,,,118.0,,,,Typically Developing Children,0
+16085,Pittsburgh,18.9,0.0,1.0,,,113.0,,,,Typically Developing Children,0
+16071,Pittsburgh,18.33,0.0,1.0,,,111.0,,,,Typically Developing Children,0
+16008,Pittsburgh,11.03,1.0,1.0,,,130.0,,,,Typically Developing Children,0
+16025,Pittsburgh,12.71,1.0,1.0,,,99.0,,,,Typically Developing Children,0
+16033,Pittsburgh,13.68,1.0,1.0,,,99.0,,,,Typically Developing Children,0
+16028,Pittsburgh,13.03,1.0,1.0,,,111.0,,,,Typically Developing Children,0
+16007,Pittsburgh,10.93,0.0,1.0,,,108.0,,,,Typically Developing Children,0
+16030,Pittsburgh,13.44,1.0,1.0,,,96.0,,,,Typically Developing Children,0
+16021,Pittsburgh,12.41,1.0,1.0,,,133.0,,,,Typically Developing Children,0
+16083,Pittsburgh,18.86,1.0,1.0,,,133.0,,,,Typically Developing Children,0
+16020,Pittsburgh,12.35,0.0,1.0,,,131.0,,,,Typically Developing Children,0
+16014,Pittsburgh,11.69,1.0,1.0,,,103.0,,,,Typically Developing Children,0
+16079,Pittsburgh,18.74,1.0,-1.0,,,119.0,,,,Typically Developing Children,0
+16051,Pittsburgh,15.88,0.0,1.0,,,99.0,,,,Typically Developing Children,0
+16040,Pittsburgh,14.63,0.0,1.0,108.0,117.0,108.0,,,,Typically Developing Children,0
+16019,Pittsburgh,12.23,0.0,1.0,,,89.0,,,,Typically Developing Children,0
+16065,Pittsburgh,17.84,0.0,1.0,,,108.0,,,,Typically Developing Children,0
+16081,Pittsburgh,18.81,1.0,1.0,,,103.0,,,,Typically Developing Children,0
+16032,Pittsburgh,13.65,0.0,-1.0,,,105.0,,,,Typically Developing Children,0
+16003,Pittsburgh,10.46,1.0,1.0,,,114.0,,,,Typically Developing Children,0
+16011,Pittsburgh,11.28,0.0,1.0,,,105.0,,,,Typically Developing Children,0
+16057,Pittsburgh,16.74,0.0,1.0,,,90.0,,,,Typically Developing Children,0
+16015,Pittsburgh,11.7,1.0,1.0,,,108.0,,,,Typically Developing Children,0
+16035,Pittsburgh,13.94,1.0,1.0,,,113.0,,,,Typically Developing Children,0
+16023,Pittsburgh,12.51,0.0,-1.0,113.0,105.0,107.0,,,,Typically Developing Children,0
+16054,Pittsburgh,16.05,1.0,1.0,,,105.0,,,,Typically Developing Children,0
+16002,Pittsburgh,10.16,0.0,1.0,,,120.0,,,,Typically Developing Children,0
+15001,WashU,9.94,1.0,1.0,,,140.0,,,,Typically Developing Children,0
+15002,WashU,7.17,0.0,1.0,,,136.0,,,,Typically Developing Children,0
+15003,WashU,9.18,1.0,1.0,,,126.0,,,,Typically Developing Children,0
+15004,WashU,7.46,0.0,1.0,,,96.0,,,,Typically Developing Children,0
+15005,WashU,21.13,0.0,1.0,,,111.0,,,,Typically Developing Children,0
+15006,WashU,21.81,0.0,1.0,,,128.0,,,,Typically Developing Children,0
+15007,WashU,21.22,0.0,1.0,,,122.0,,,,Typically Developing Children,0
+15008,WashU,8.64,0.0,1.0,,,141.0,,,,Typically Developing Children,0
+15010,WashU,7.63,0.0,1.0,,,99.0,,,,Typically Developing Children,0
+15011,WashU,7.26,1.0,1.0,,,124.0,,,,Typically Developing Children,0
+15012,WashU,8.96,0.0,1.0,,,109.0,,,,Typically Developing Children,0
+15013,WashU,7.67,0.0,1.0,,,117.0,,,,Typically Developing Children,0
+15014,WashU,7.09,0.0,1.0,,,121.0,,,,Typically Developing Children,0
+15015,WashU,8.1,0.0,1.0,,,109.0,,,,Typically Developing Children,0
+15016,WashU,8.3,1.0,1.0,,,96.0,,,,Typically Developing Children,0
+15017,WashU,8.02,1.0,1.0,,,98.0,,,,Typically Developing Children,0
+15018,WashU,8.05,0.0,1.0,,,112.0,,,,Typically Developing Children,0
+15020,WashU,8.41,0.0,1.0,,,139.0,,,,Typically Developing Children,0
+15021,WashU,7.52,0.0,1.0,,,86.0,,,,Typically Developing Children,0
+15022,WashU,9.17,1.0,1.0,,,118.0,,,,Typically Developing Children,0
+15023,WashU,7.77,0.0,1.0,,,119.0,,,,Typically Developing Children,0
+15024,WashU,7.25,1.0,1.0,,,136.0,,,,Typically Developing Children,0
+15025,WashU,7.75,0.0,1.0,,,114.0,,,,Typically Developing Children,0
+15026,WashU,10.11,0.0,1.0,,,113.0,,,,Typically Developing Children,0
+15027,WashU,14.89,0.0,1.0,,,123.0,,,,Typically Developing Children,0
+15028,WashU,9.23,1.0,1.0,,,121.0,,,,Typically Developing Children,0
+15029,WashU,11.24,1.0,1.0,,,101.0,,,,Typically Developing Children,0
+15030,WashU,14.45,1.0,1.0,,,114.0,,,,Typically Developing Children,0
+15031,WashU,12.35,1.0,1.0,,,120.0,,,,Typically Developing Children,0
+15032,WashU,10.9,1.0,1.0,,,128.0,,,,Typically Developing Children,0
+15033,WashU,11.96,0.0,1.0,,,134.0,,,,Typically Developing Children,0
+15034,WashU,10.28,1.0,1.0,,,133.0,,,,Typically Developing Children,0
+15035,WashU,11.17,1.0,1.0,,,121.0,,,,Typically Developing Children,0
+15036,WashU,12.77,0.0,1.0,,,109.0,,,,Typically Developing Children,0
+15037,WashU,14.43,0.0,1.0,,,107.0,,,,Typically Developing Children,0
+15038,WashU,12.38,1.0,1.0,,,128.0,,,,Typically Developing Children,0
+15039,WashU,14.25,0.0,1.0,,,86.0,,,,Typically Developing Children,0
+15040,WashU,15.0,1.0,1.0,,,123.0,,,,Typically Developing Children,0
+15041,WashU,14.73,1.0,1.0,,,115.0,,,,Typically Developing Children,0
+15042,WashU,13.66,1.0,1.0,,,107.0,,,,Typically Developing Children,0
+15043,WashU,14.56,1.0,1.0,,,125.0,,,,Typically Developing Children,0
+15044,WashU,10.35,1.0,1.0,,,97.0,,,,Typically Developing Children,0
+15045,WashU,13.18,1.0,1.0,,,107.0,,,,Typically Developing Children,0
+15046,WashU,9.63,1.0,1.0,,,104.0,,,,Typically Developing Children,0
+15047,WashU,13.07,1.0,1.0,,,126.0,,,,Typically Developing Children,0
+15048,WashU,11.62,1.0,1.0,,,106.0,,,,Typically Developing Children,0
+15049,WashU,9.98,1.0,1.0,,,139.0,,,,Typically Developing Children,0
+15050,WashU,11.43,0.0,1.0,,,103.0,,,,Typically Developing Children,0
+15051,WashU,8.16,1.0,1.0,,,89.0,,,,Typically Developing Children,0
+15052,WashU,21.83,1.0,1.0,,,127.0,,,,Typically Developing Children,0
+15053,WashU,15.29,0.0,1.0,,,101.0,,,,Typically Developing Children,0
+15054,WashU,13.47,0.0,1.0,,,117.0,,,,Typically Developing Children,0
+15055,WashU,9.2,0.0,1.0,,,129.0,,,,Typically Developing Children,0
+15056,WashU,10.97,1.0,1.0,,,118.0,,,,Typically Developing Children,0
+15057,WashU,21.24,1.0,1.0,,,122.0,,,,Typically Developing Children,0
+15058,WashU,14.08,0.0,1.0,,,115.0,,,,Typically Developing Children,0
+15059,WashU,9.05,0.0,1.0,,,103.0,,,,Typically Developing Children,0
+15060,WashU,9.76,1.0,1.0,,,137.0,,,,Typically Developing Children,0
+15061,WashU,12.04,1.0,1.0,,,98.0,,,,Typically Developing Children,0
+15062,WashU,12.88,1.0,1.0,,,108.0,,,,Typically Developing Children,0
