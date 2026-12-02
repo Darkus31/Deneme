@@ -1,0 +1,2274 @@
+{
+  "RF_tum": {
+    "algoritma": "RF",
+    "ad": "Tüm özellikler",
+    "ayar_sayisi": 54,
+    "arama_suresi_sn": 32.632275342941284,
+    "en_iyi_ayar": {
+      "max_depth": 10,
+      "max_features": "sqrt",
+      "min_samples_leaf": 2,
+      "n_estimators": 100
+    },
+    "cv_f1_en_iyi": 0.9807064899324962,
+    "cv_dogruluk_ort": 0.9828755113968439,
+    "cv_dogruluk_std": 0.010720541213856268,
+    "cv_f1_ort": 0.9807064899324962,
+    "cv_f1_std": 0.012328619278036893,
+    "egitim_dogruluk": 1.0,
+    "test_dogruluk": 0.972972972972973,
+    "test_f1_macro": 0.9694444444444444,
+    "test_f1_agirlikli": 0.972972972972973,
+    "tahmin_suresi_ms": 7.65228271484375,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.9166666666666666,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.9,
+        "recall": 0.9,
+        "f1-score": 0.9,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.972972972972973,
+      "macro avg": {
+        "precision": 0.9694444444444444,
+        "recall": 0.9694444444444444,
+        "f1-score": 0.9694444444444444,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.972972972972973,
+        "recall": 0.972972972972973,
+        "f1-score": 0.972972972972973,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        23,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      }
+    ],
+    "oob_skoru": 0.9794520547945206,
+    "ozellik_onemleri": [
+      {
+        "ozellik": "clubbing_rete_ridges",
+        "onem": 0.09264525009906903
+      },
+      {
+        "ozellik": "fibrosis_papillary_dermis",
+        "onem": 0.09102319242694158
+      },
+      {
+        "ozellik": "spongiosis",
+        "onem": 0.07249479580469798
+      },
+      {
+        "ozellik": "thinning_suprapapillary_epidermis",
+        "onem": 0.0710289745535779
+      },
+      {
+        "ozellik": "koebner_phenomenon",
+        "onem": 0.061242329820341584
+      },
+      {
+        "ozellik": "elongation_rete_ridges",
+        "onem": 0.05971975960434038
+      },
+      {
+        "ozellik": "vacuolisation_damage_basal_layer",
+        "onem": 0.04922841599750387
+      },
+      {
+        "ozellik": "melanin_incontinence",
+        "onem": 0.037905438019433565
+      },
+      {
+        "ozellik": "focal_hypergranulosis",
+        "onem": 0.0370507285766233
+      },
+      {
+        "ozellik": "knee_and_elbow_involvement",
+        "onem": 0.03601802291062897
+      },
+      {
+        "ozellik": "saw_tooth_appearance_retes",
+        "onem": 0.035572865773852394
+      },
+      {
+        "ozellik": "oral_mucosal_involvement",
+        "onem": 0.030900164264674117
+      },
+      {
+        "ozellik": "PNL_infiltrate",
+        "onem": 0.029740398250107464
+      },
+      {
+        "ozellik": "polygonal_papules",
+        "onem": 0.02969899854335183
+      },
+      {
+        "ozellik": "munro_microabcess",
+        "onem": 0.024867472229476377
+      },
+      {
+        "ozellik": "exocytosis",
+        "onem": 0.024414885571012564
+      },
+      {
+        "ozellik": "band_like_infiltrate",
+        "onem": 0.023071480952376544
+      },
+      {
+        "ozellik": "follicular_horn_plug",
+        "onem": 0.021999402110396075
+      },
+      {
+        "ozellik": "scalp_involvement",
+        "onem": 0.021633565124445316
+      },
+      {
+        "ozellik": "age",
+        "onem": 0.018279114284060167
+      },
+      {
+        "ozellik": "itching",
+        "onem": 0.01782136529171669
+      },
+      {
+        "ozellik": "perifollicular_parakeratosis",
+        "onem": 0.0177518621701659
+      },
+      {
+        "ozellik": "disappearance_granular_layer",
+        "onem": 0.015926526214477505
+      },
+      {
+        "ozellik": "scaling",
+        "onem": 0.013094570417382219
+      },
+      {
+        "ozellik": "follicular_papules",
+        "onem": 0.01286328139502343
+      },
+      {
+        "ozellik": "definite_borders",
+        "onem": 0.009323143205611402
+      },
+      {
+        "ozellik": "eosinophils_infiltrate",
+        "onem": 0.008811445856372118
+      },
+      {
+        "ozellik": "hyperkeratosis",
+        "onem": 0.007183416919234485
+      },
+      {
+        "ozellik": "parakeratosis",
+        "onem": 0.006593648611568586
+      },
+      {
+        "ozellik": "acanthosis",
+        "onem": 0.006074149830720058
+      },
+      {
+        "ozellik": "erythema",
+        "onem": 0.005440257780178638
+      },
+      {
+        "ozellik": "spongiform_pustule",
+        "onem": 0.005377067114880141
+      },
+      {
+        "ozellik": "inflammatory_mononuclear_infiltrate",
+        "onem": 0.0037888336553495118
+      },
+      {
+        "ozellik": "family_history",
+        "onem": 0.001415176620408153
+      }
+    ],
+    "agac_etkisi": {
+      "100": 0.9807064899324962,
+      "300": 0.9780512030666829,
+      "500": 0.9804450520239995
+    },
+    "derinlik_etkisi": {
+      "10": 0.9807064899324962,
+      "5": 0.9776477434372172,
+      "sinirsiz": 0.9780512030666829
+    }
+  },
+  "RF_klinik": {
+    "algoritma": "RF",
+    "ad": "Yalnız klinik özellikler",
+    "ayar_sayisi": 54,
+    "arama_suresi_sn": 30.47508692741394,
+    "en_iyi_ayar": {
+      "max_depth": 5,
+      "max_features": "sqrt",
+      "min_samples_leaf": 1,
+      "n_estimators": 100
+    },
+    "cv_f1_en_iyi": 0.8936305241026604,
+    "cv_dogruluk_ort": 0.8972530683810638,
+    "cv_dogruluk_std": 0.024068276317130342,
+    "cv_f1_ort": 0.8936305241026604,
+    "cv_f1_std": 0.022495423159621105,
+    "egitim_dogruluk": 0.9143835616438356,
+    "test_dogruluk": 0.8783783783783784,
+    "test_f1_macro": 0.8819894854982574,
+    "test_f1_agirlikli": 0.8813382760751183,
+    "tahmin_suresi_ms": 6.180286407470703,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 0.9523809523809523,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.9090909090909091,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7407407407407407,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.8783783783783784,
+      "macro avg": {
+        "precision": 0.8846560846560848,
+        "recall": 0.8838164251207729,
+        "f1-score": 0.8819894854982574,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.8891033891033892,
+        "recall": 0.8783783783783784,
+        "f1-score": 0.8813382760751183,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        20,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        10,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        8,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 43,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Sedef"
+      },
+      {
+        "hasta_no": 121,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 133,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 141,
+        "gercek": "Sedef",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 183,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 271,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Kronik dermatit"
+      }
+    ],
+    "oob_skoru": 0.8595890410958904,
+    "ozellik_onemleri": [
+      {
+        "ozellik": "oral_mucosal_involvement",
+        "onem": 0.16641181912110056
+      },
+      {
+        "ozellik": "polygonal_papules",
+        "onem": 0.15711333294597613
+      },
+      {
+        "ozellik": "scalp_involvement",
+        "onem": 0.14479164429137392
+      },
+      {
+        "ozellik": "knee_and_elbow_involvement",
+        "onem": 0.1304302958731092
+      },
+      {
+        "ozellik": "koebner_phenomenon",
+        "onem": 0.10239670298074097
+      },
+      {
+        "ozellik": "definite_borders",
+        "onem": 0.06373079056664421
+      },
+      {
+        "ozellik": "scaling",
+        "onem": 0.06235873261499296
+      },
+      {
+        "ozellik": "age",
+        "onem": 0.05380617638299424
+      },
+      {
+        "ozellik": "follicular_papules",
+        "onem": 0.04528723337309655
+      },
+      {
+        "ozellik": "itching",
+        "onem": 0.0412767467118788
+      },
+      {
+        "ozellik": "erythema",
+        "onem": 0.024735451766710284
+      },
+      {
+        "ozellik": "family_history",
+        "onem": 0.007661073371382233
+      }
+    ],
+    "agac_etkisi": {
+      "100": 0.8936305241026604,
+      "300": 0.8841827547723362,
+      "500": 0.8861541408368035
+    },
+    "derinlik_etkisi": {
+      "10": 0.8841827547723362,
+      "5": 0.8936305241026604,
+      "sinirsiz": 0.8819064612717863
+    }
+  },
+  "KNN_tum": {
+    "algoritma": "KNN",
+    "ad": "Tüm özellikler",
+    "ayar_sayisi": 100,
+    "arama_suresi_sn": 1.4621803760528564,
+    "en_iyi_ayar": {
+      "metric": "manhattan",
+      "n_neighbors": 8,
+      "weights": "distance"
+    },
+    "cv_f1_en_iyi": 0.9741058119154093,
+    "cv_dogruluk_ort": 0.9760374050263005,
+    "cv_dogruluk_std": 0.017309102350571957,
+    "cv_f1_ort": 0.9741058119154093,
+    "cv_f1_std": 0.017526312318529726,
+    "egitim_dogruluk": 1.0,
+    "test_dogruluk": 0.918918918918919,
+    "test_f1_macro": 0.9159459952563401,
+    "test_f1_agirlikli": 0.9202088788295686,
+    "tahmin_suresi_ms": 3.0982494354248047,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 0.9565217391304348,
+        "f1-score": 0.9777777777777777,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.8,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9655172413793104,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1-score": 0.8,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.918918918918919,
+      "macro avg": {
+        "precision": 0.9292929292929292,
+        "recall": 0.9260869565217392,
+        "f1-score": 0.9159459952563401,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.9426699426699425,
+        "recall": 0.918918918918919,
+        "f1-score": 0.9202088788295686,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        22,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 43,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 104,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 143,
+        "gercek": "Liken planus",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 159,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Kronik dermatit"
+      }
+    ],
+    "k_egrisi": [
+      {
+        "k": 1,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9533695759005356,
+        "std": 0.02101007202076007
+      },
+      {
+        "k": 1,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9533695759005356,
+        "std": 0.02101007202076007
+      },
+      {
+        "k": 2,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9415527251797275,
+        "std": 0.011394771583581514
+      },
+      {
+        "k": 2,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9533695759005356,
+        "std": 0.02101007202076007
+      },
+      {
+        "k": 3,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9639592035644668,
+        "std": 0.022718599020644967
+      },
+      {
+        "k": 3,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9606165331629729,
+        "std": 0.024850411540167122
+      },
+      {
+        "k": 4,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.966486805248415,
+        "std": 0.026800672115680185
+      },
+      {
+        "k": 4,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9639592035644668,
+        "std": 0.022718599020644967
+      },
+      {
+        "k": 5,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9627945681196455,
+        "std": 0.02573911533845633
+      },
+      {
+        "k": 5,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9624210853932216,
+        "std": 0.025485226247941684
+      },
+      {
+        "k": 6,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9586115615836978,
+        "std": 0.02052391540785829
+      },
+      {
+        "k": 6,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9660975559814569,
+        "std": 0.021517782354291172
+      },
+      {
+        "k": 7,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9624210853932216,
+        "std": 0.025485226247941684
+      },
+      {
+        "k": 7,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9624210853932216,
+        "std": 0.025485226247941684
+      },
+      {
+        "k": 8,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9624210853932216,
+        "std": 0.025485226247941684
+      },
+      {
+        "k": 8,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9660975559814569,
+        "std": 0.021517782354291172
+      },
+      {
+        "k": 9,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9622866398021197,
+        "std": 0.026783281267775485
+      },
+      {
+        "k": 9,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9660975559814569,
+        "std": 0.021517782354291172
+      },
+      {
+        "k": 10,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9586101692138843,
+        "std": 0.02959399453327952
+      },
+      {
+        "k": 10,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9622866398021197,
+        "std": 0.026783281267775485
+      },
+      {
+        "k": 11,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9548333660949758,
+        "std": 0.022702267773076656
+      },
+      {
+        "k": 11,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9548333660949758,
+        "std": 0.022702267773076656
+      },
+      {
+        "k": 12,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9637508395170935,
+        "std": 0.022280830903203777
+      },
+      {
+        "k": 12,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9637508395170935,
+        "std": 0.022280830903203777
+      },
+      {
+        "k": 13,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9448636706144444,
+        "std": 0.024848061319643285
+      },
+      {
+        "k": 13,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9486745867937818,
+        "std": 0.022268630484639902
+      },
+      {
+        "k": 14,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9623823857028192,
+        "std": 0.01595898953747694
+      },
+      {
+        "k": 14,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9598705505594051,
+        "std": 0.016989374558286745
+      },
+      {
+        "k": 15,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9451772814388913,
+        "std": 0.018223822577159446
+      },
+      {
+        "k": 15,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9451772814388913,
+        "std": 0.018223822577159446
+      },
+      {
+        "k": 16,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9563847117794486,
+        "std": 0.023898126231799266
+      },
+      {
+        "k": 16,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9563847117794486,
+        "std": 0.023898126231799266
+      },
+      {
+        "k": 17,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.948869518567661,
+        "std": 0.022759087783813838
+      },
+      {
+        "k": 17,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.948869518567661,
+        "std": 0.022759087783813838
+      },
+      {
+        "k": 18,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 18,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 19,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9452708159287108,
+        "std": 0.02664748078304454
+      },
+      {
+        "k": 19,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9452708159287108,
+        "std": 0.02664748078304454
+      },
+      {
+        "k": 20,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 20,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 21,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 21,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 22,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 22,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 23,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9627381361901486,
+        "std": 0.01775962543940067
+      },
+      {
+        "k": 23,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9602263010467345,
+        "std": 0.018738755821158234
+      },
+      {
+        "k": 24,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9505285272003539,
+        "std": 0.022634845981894254
+      },
+      {
+        "k": 24,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.9564262781135845,
+        "std": 0.02498589226784336
+      },
+      {
+        "k": 25,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.9445193867020493,
+        "std": 0.017842364327508964
+      },
+      {
+        "k": 25,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.952928972758694,
+        "std": 0.02268767685786794
+      },
+      {
+        "k": 1,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9529040180665568,
+        "std": 0.022871145965901424
+      },
+      {
+        "k": 1,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9529040180665568,
+        "std": 0.022871145965901424
+      },
+      {
+        "k": 2,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9495245578295114,
+        "std": 0.00981443392611548
+      },
+      {
+        "k": 2,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9529040180665568,
+        "std": 0.022871145965901424
+      },
+      {
+        "k": 3,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9674273101053286,
+        "std": 0.021428650542210714
+      },
+      {
+        "k": 3,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9635057414778776,
+        "std": 0.02434241745417286
+      },
+      {
+        "k": 4,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9625543024227234,
+        "std": 0.010559033657159248
+      },
+      {
+        "k": 4,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9626093829344603,
+        "std": 0.015223944843151944
+      },
+      {
+        "k": 5,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9628266335774075,
+        "std": 0.018662128853745432
+      },
+      {
+        "k": 5,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9665031041656429,
+        "std": 0.012602034833673585
+      },
+      {
+        "k": 6,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9563659966910741,
+        "std": 0.0166323951229915
+      },
+      {
+        "k": 6,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9641079823742362,
+        "std": 0.02070978953403682
+      },
+      {
+        "k": 7,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9668540223106786,
+        "std": 0.02337093197400894
+      },
+      {
+        "k": 7,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.017885656390999916
+      },
+      {
+        "k": 8,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9663638262322471,
+        "std": 0.017598832768418882
+      },
+      {
+        "k": 8,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9741058119154093,
+        "std": 0.017526312318529726
+      },
+      {
+        "k": 9,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9715939767719954,
+        "std": 0.019707533732824797
+      },
+      {
+        "k": 9,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9715939767719954,
+        "std": 0.019707533732824797
+      },
+      {
+        "k": 10,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.970036570183629,
+        "std": 0.015323575549910698
+      },
+      {
+        "k": 10,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9715939767719954,
+        "std": 0.019707533732824797
+      },
+      {
+        "k": 11,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 11,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 12,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 12,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9715939767719954,
+        "std": 0.019707533732824797
+      },
+      {
+        "k": 13,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 13,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.967645175029076,
+        "std": 0.01952625127606979
+      },
+      {
+        "k": 14,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9663474863629663,
+        "std": 0.011787390048818482
+      },
+      {
+        "k": 14,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9663474863629663,
+        "std": 0.011787390048818482
+      },
+      {
+        "k": 15,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 15,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.967645175029076,
+        "std": 0.01952625127606979
+      },
+      {
+        "k": 16,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 16,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.967645175029076,
+        "std": 0.01952625127606979
+      },
+      {
+        "k": 17,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 17,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.967645175029076,
+        "std": 0.01952625127606979
+      },
+      {
+        "k": 18,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 18,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 19,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 19,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 20,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 20,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 21,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 21,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 22,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 22,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 23,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 23,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 24,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9701570101724901,
+        "std": 0.01755755786355896
+      },
+      {
+        "k": 24,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9664533064687865,
+        "std": 0.022571169496908745
+      },
+      {
+        "k": 25,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.9660975559814571,
+        "std": 0.021245848795516494
+      },
+      {
+        "k": 25,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.9639414713253723,
+        "std": 0.023745697651883554
+      }
+    ]
+  },
+  "KNN_klinik": {
+    "algoritma": "KNN",
+    "ad": "Yalnız klinik özellikler",
+    "ayar_sayisi": 100,
+    "arama_suresi_sn": 1.199713945388794,
+    "en_iyi_ayar": {
+      "metric": "manhattan",
+      "n_neighbors": 3,
+      "weights": "distance"
+    },
+    "cv_f1_en_iyi": 0.8468533152562611,
+    "cv_dogruluk_ort": 0.8457042665108124,
+    "cv_dogruluk_std": 0.029628393410665064,
+    "cv_f1_ort": 0.8468533152562611,
+    "cv_f1_std": 0.032757148353721524,
+    "egitim_dogruluk": 0.9965753424657534,
+    "test_dogruluk": 0.7972972972972973,
+    "test_f1_macro": 0.7901728810391552,
+    "test_f1_agirlikli": 0.800058342615113,
+    "tahmin_suresi_ms": 2.62451171875,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 0.782608695652174,
+        "f1-score": 0.8780487804878049,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.5882352941176471,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.6896551724137931,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.5333333333333333,
+        "recall": 0.8,
+        "f1-score": 0.64,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.8,
+        "recall": 0.4,
+        "f1-score": 0.5333333333333333,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.7972972972972973,
+      "macro avg": {
+        "precision": 0.8202614379084968,
+        "recall": 0.8026570048309178,
+        "f1-score": 0.7901728810391552,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.8431372549019609,
+        "recall": 0.7972972972972973,
+        "f1-score": 0.800058342615113,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        18,
+        3,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        3,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 43,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 86,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 121,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 133,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 141,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 183,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 228,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 262,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 271,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 294,
+        "gercek": "Sedef",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Kronik dermatit"
+      },
+      {
+        "hasta_no": 337,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 338,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      }
+    ],
+    "k_egrisi": [
+      {
+        "k": 1,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7858734027249956,
+        "std": 0.04296856378733112
+      },
+      {
+        "k": 1,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.7858734027249956,
+        "std": 0.04296856378733112
+      },
+      {
+        "k": 2,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7855028921363556,
+        "std": 0.046374253478864584
+      },
+      {
+        "k": 2,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.7966482565261652,
+        "std": 0.02722311263397813
+      },
+      {
+        "k": 3,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.818836270879278,
+        "std": 0.042149191250925956
+      },
+      {
+        "k": 3,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8270595165110557,
+        "std": 0.031128694067119718
+      },
+      {
+        "k": 4,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8014240873515337,
+        "std": 0.04989157583877341
+      },
+      {
+        "k": 4,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8140774330026563,
+        "std": 0.04270859624713812
+      },
+      {
+        "k": 5,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.812916276344396,
+        "std": 0.05244565259955565
+      },
+      {
+        "k": 5,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8112094332693316,
+        "std": 0.04904813858440812
+      },
+      {
+        "k": 6,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7983097791914591,
+        "std": 0.05509382406351828
+      },
+      {
+        "k": 6,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8151824537129402,
+        "std": 0.05131374127687164
+      },
+      {
+        "k": 7,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8031490374689977,
+        "std": 0.04999621617114375
+      },
+      {
+        "k": 7,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8044569475385176,
+        "std": 0.04329860022260881
+      },
+      {
+        "k": 8,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7960914579857888,
+        "std": 0.06829329130074831
+      },
+      {
+        "k": 8,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8061910105769284,
+        "std": 0.043840057975346784
+      },
+      {
+        "k": 9,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8040646664452673,
+        "std": 0.05706754960290033
+      },
+      {
+        "k": 9,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.805707210061495,
+        "std": 0.054685522580837836
+      },
+      {
+        "k": 10,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7962101041402406,
+        "std": 0.06004240735114746
+      },
+      {
+        "k": 10,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.804095802071032,
+        "std": 0.050674740311174915
+      },
+      {
+        "k": 11,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8059756164057529,
+        "std": 0.043600916169394724
+      },
+      {
+        "k": 11,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8085483475762093,
+        "std": 0.04589299439828718
+      },
+      {
+        "k": 12,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.805638019930049,
+        "std": 0.05638187561163941
+      },
+      {
+        "k": 12,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8045007285285901,
+        "std": 0.04401510303337536
+      },
+      {
+        "k": 13,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8052620395392616,
+        "std": 0.05526397997200216
+      },
+      {
+        "k": 13,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8005040925586066,
+        "std": 0.0415518014675331
+      },
+      {
+        "k": 14,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.801636962570195,
+        "std": 0.04763710980649864
+      },
+      {
+        "k": 14,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.812022639371271,
+        "std": 0.030053035796965534
+      },
+      {
+        "k": 15,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8096989062351808,
+        "std": 0.031058185415756324
+      },
+      {
+        "k": 15,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8092094139493499,
+        "std": 0.03184436067080341
+      },
+      {
+        "k": 16,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7903196084267539,
+        "std": 0.04820143413824711
+      },
+      {
+        "k": 16,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.810281054726873,
+        "std": 0.037613425444796886
+      },
+      {
+        "k": 17,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7912702704387969,
+        "std": 0.054789166217184375
+      },
+      {
+        "k": 17,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.7963190440852957,
+        "std": 0.04487335245790684
+      },
+      {
+        "k": 18,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.7985438776888478,
+        "std": 0.055241784944429384
+      },
+      {
+        "k": 18,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.803605786186616,
+        "std": 0.03734349113602084
+      },
+      {
+        "k": 19,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8167846167735767,
+        "std": 0.03625404181702714
+      },
+      {
+        "k": 19,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8082219543321958,
+        "std": 0.0388051460088603
+      },
+      {
+        "k": 20,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8151827943277645,
+        "std": 0.042519375785950206
+      },
+      {
+        "k": 20,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.806875921848056,
+        "std": 0.03953763480794471
+      },
+      {
+        "k": 21,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8118891435341137,
+        "std": 0.04031148500948566
+      },
+      {
+        "k": 21,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8065706893604976,
+        "std": 0.033309333668036754
+      },
+      {
+        "k": 22,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8043141638855037,
+        "std": 0.042316062643424635
+      },
+      {
+        "k": 22,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.7993554699393957,
+        "std": 0.041760310888638595
+      },
+      {
+        "k": 23,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8002028461041093,
+        "std": 0.05655981680798206
+      },
+      {
+        "k": 23,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8037999143838401,
+        "std": 0.03616893023794602
+      },
+      {
+        "k": 24,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8019440678453311,
+        "std": 0.054995923468279403
+      },
+      {
+        "k": 24,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8038442654576029,
+        "std": 0.036187731163709276
+      },
+      {
+        "k": 25,
+        "agirlik": "uniform",
+        "metrik": "euclidean",
+        "f1": 0.8015067365944987,
+        "std": 0.05696216741999236
+      },
+      {
+        "k": 25,
+        "agirlik": "distance",
+        "metrik": "euclidean",
+        "f1": 0.8107598837031444,
+        "std": 0.03476339274634049
+      },
+      {
+        "k": 1,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7908913250195779,
+        "std": 0.041116836352483754
+      },
+      {
+        "k": 1,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.7908913250195779,
+        "std": 0.041116836352483754
+      },
+      {
+        "k": 2,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7785601645986624,
+        "std": 0.05606490132776788
+      },
+      {
+        "k": 2,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8020755355458938,
+        "std": 0.024787296179882873
+      },
+      {
+        "k": 3,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8241400205597944,
+        "std": 0.048841335104781086
+      },
+      {
+        "k": 3,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8468533152562611,
+        "std": 0.032757148353721524
+      },
+      {
+        "k": 4,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8260967392683394,
+        "std": 0.03263342301444792
+      },
+      {
+        "k": 4,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8333680415075602,
+        "std": 0.04177482789962385
+      },
+      {
+        "k": 5,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.817493408839954,
+        "std": 0.04993473763818411
+      },
+      {
+        "k": 5,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.835014645962214,
+        "std": 0.03682273922118915
+      },
+      {
+        "k": 6,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8085874987082395,
+        "std": 0.027412722280311778
+      },
+      {
+        "k": 6,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8233246314146145,
+        "std": 0.03558530199313661
+      },
+      {
+        "k": 7,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8249622808118232,
+        "std": 0.03347267547521011
+      },
+      {
+        "k": 7,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8179546894283716,
+        "std": 0.024856953365966068
+      },
+      {
+        "k": 8,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.814030706174061,
+        "std": 0.023202939428158747
+      },
+      {
+        "k": 8,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8293364827670231,
+        "std": 0.028113664966469044
+      },
+      {
+        "k": 9,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.810105664596343,
+        "std": 0.03677258716651781
+      },
+      {
+        "k": 9,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8222900195020916,
+        "std": 0.02672110371528523
+      },
+      {
+        "k": 10,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8172152314244767,
+        "std": 0.028545929220514476
+      },
+      {
+        "k": 10,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8276829486690145,
+        "std": 0.028013839951200707
+      },
+      {
+        "k": 11,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8076188660865267,
+        "std": 0.026846550154589897
+      },
+      {
+        "k": 11,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8395313497780833,
+        "std": 0.015066792572147965
+      },
+      {
+        "k": 12,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8172821210375053,
+        "std": 0.0336785702454491
+      },
+      {
+        "k": 12,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8171722927827719,
+        "std": 0.020429295384372027
+      },
+      {
+        "k": 13,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8224688608791786,
+        "std": 0.028871463509670056
+      },
+      {
+        "k": 13,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8195101079034967,
+        "std": 0.016084035688941064
+      },
+      {
+        "k": 14,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8150627712031646,
+        "std": 0.02910677762245807
+      },
+      {
+        "k": 14,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8199778101359045,
+        "std": 0.023323701186928412
+      },
+      {
+        "k": 15,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8059120676468885,
+        "std": 0.028633236863716813
+      },
+      {
+        "k": 15,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8097977320440618,
+        "std": 0.02745458336420981
+      },
+      {
+        "k": 16,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.803275345121621,
+        "std": 0.022096936624447
+      },
+      {
+        "k": 16,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.818256218996155,
+        "std": 0.02019105071653372
+      },
+      {
+        "k": 17,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7984026077225679,
+        "std": 0.02488317060761159
+      },
+      {
+        "k": 17,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8168545516705409,
+        "std": 0.036487756466462615
+      },
+      {
+        "k": 18,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7912030648396222,
+        "std": 0.030354892072009785
+      },
+      {
+        "k": 18,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8154071030651975,
+        "std": 0.02410677972095786
+      },
+      {
+        "k": 19,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7814481180320437,
+        "std": 0.04165120790545104
+      },
+      {
+        "k": 19,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8149829386702431,
+        "std": 0.030042634054926833
+      },
+      {
+        "k": 20,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.8031441720963842,
+        "std": 0.031079529507327536
+      },
+      {
+        "k": 20,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.818030557717862,
+        "std": 0.026486886258573584
+      },
+      {
+        "k": 21,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7973440848103635,
+        "std": 0.03818321297297224
+      },
+      {
+        "k": 21,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8234499395056648,
+        "std": 0.02974927115829036
+      },
+      {
+        "k": 22,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7935856994049193,
+        "std": 0.03132204180745093
+      },
+      {
+        "k": 22,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8076144596547051,
+        "std": 0.03871428029147394
+      },
+      {
+        "k": 23,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7781608568419692,
+        "std": 0.03928713575768141
+      },
+      {
+        "k": 23,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.7965452523082062,
+        "std": 0.047264915006527505
+      },
+      {
+        "k": 24,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.7915383662721103,
+        "std": 0.033096842745395885
+      },
+      {
+        "k": 24,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.8011484525693012,
+        "std": 0.048751018632928626
+      },
+      {
+        "k": 25,
+        "agirlik": "uniform",
+        "metrik": "manhattan",
+        "f1": 0.778486561446112,
+        "std": 0.0365857603938143
+      },
+      {
+        "k": 25,
+        "agirlik": "distance",
+        "metrik": "manhattan",
+        "f1": 0.7989906920291876,
+        "std": 0.046334933885158566
+      }
+    ]
+  }
+}
