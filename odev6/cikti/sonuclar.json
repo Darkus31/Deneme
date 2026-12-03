@@ -1,0 +1,329 @@
+{
+  "tum": {
+    "ad": "Tüm özellikler",
+    "ayar_sayisi": 35,
+    "en_iyi_ayar": {
+      "C": 1,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    "destek_vektoru_sayisi": 139,
+    "cv_f1_en_iyi": 0.9727923976608187,
+    "cv_dogruluk_ort": 0.975978959672706,
+    "cv_dogruluk_std": 0.020632451538256467,
+    "egitim_dogruluk": 0.9828767123287672,
+    "test_dogruluk": 0.9594594594594594,
+    "test_f1_macro": 0.9544513457556936,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.8695652173913043,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "f1-score": 0.8571428571428571,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.9594594594594594,
+      "macro avg": {
+        "precision": 0.9545454545454546,
+        "recall": 0.9555555555555556,
+        "f1-score": 0.9544513457556936,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.9606879606879607,
+        "recall": 0.9594594594594594,
+        "f1-score": 0.959543394326003,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        23,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        9,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 43,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      }
+    ],
+    "cekirdek_en_iyi_cv_f1": {
+      "linear": 0.9690542942323128,
+      "poly": 0.9560942856487344,
+      "rbf": 0.9727923976608187
+    },
+    "dogrusal_c_etkisi": {
+      "0.01": 0.9690542942323128,
+      "0.1": 0.9652447704227891,
+      "1.0": 0.9648718051814027,
+      "10.0": 0.9688095238095238,
+      "100.0": 0.9688095238095238
+    }
+  },
+  "klinik": {
+    "ad": "Yalnız klinik özellikler",
+    "ayar_sayisi": 35,
+    "en_iyi_ayar": {
+      "C": 10,
+      "gamma": 0.01,
+      "kernel": "rbf"
+    },
+    "destek_vektoru_sayisi": 129,
+    "cv_f1_en_iyi": 0.8687109985734274,
+    "cv_dogruluk_ort": 0.8732320280537698,
+    "cv_dogruluk_std": 0.04548700905777476,
+    "egitim_dogruluk": 0.910958904109589,
+    "test_dogruluk": 0.8648648648648649,
+    "test_f1_macro": 0.8615747074023408,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.9302325581395349,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.6111111111111112,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.7333333333333333,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6,
+        "f1-score": 0.7058823529411765,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 4.0
+      },
+      "accuracy": 0.8648648648648649,
+      "macro avg": {
+        "precision": 0.8780423280423281,
+        "recall": 0.8643719806763284,
+        "f1-score": 0.8615747074023408,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.8906048906048906,
+        "recall": 0.8648648648648649,
+        "f1-score": 0.8682996265759605,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        20,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        6,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 133,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 141,
+        "gercek": "Sedef",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 183,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 228,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 271,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Kronik dermatit"
+      },
+      {
+        "hasta_no": 337,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 338,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      }
+    ],
+    "cekirdek_en_iyi_cv_f1": {
+      "linear": 0.8548016623529456,
+      "poly": 0.8300720855627954,
+      "rbf": 0.8687109985734274
+    },
+    "dogrusal_c_etkisi": {
+      "0.01": 0.8298290329842356,
+      "0.1": 0.8548016623529456,
+      "1.0": 0.849584530578673,
+      "10.0": 0.8374578264537188,
+      "100.0": 0.8420699079043068
+    }
+  }
+}
