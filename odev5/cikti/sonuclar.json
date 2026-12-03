@@ -1,0 +1,361 @@
+{
+  "tum": {
+    "ad": "Tüm özellikler",
+    "en_iyi_ayar": {
+      "criterion": "gini",
+      "max_depth": 6,
+      "min_samples_leaf": 1
+    },
+    "derinlik": 6,
+    "yaprak_sayisi": 9,
+    "cv_f1_en_iyi": 0.9286520712826407,
+    "cv_dogruluk_ort": 0.9485680888369374,
+    "cv_dogruluk_std": 0.028504920017352064,
+    "egitim_dogruluk": 0.9863013698630136,
+    "test_dogruluk": 0.918918918918919,
+    "test_f1_macro": 0.8843843470280253,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 1.0,
+        "recall": 0.9130434782608695,
+        "f1-score": 0.9545454545454546,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.7333333333333333,
+        "recall": 0.9166666666666666,
+        "f1-score": 0.8148148148148148,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 0.9333333333333333,
+        "f1-score": 0.9655172413793104,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1-score": 0.9523809523809523,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1-score": 0.6666666666666666,
+        "support": 4.0
+      },
+      "accuracy": 0.918918918918919,
+      "macro avg": {
+        "precision": 0.9252525252525253,
+        "recall": 0.8771739130434782,
+        "f1-score": 0.8843843470280253,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.9321867321867322,
+        "recall": 0.918918918918919,
+        "f1-score": 0.9179644265851163,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        21,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        11,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        14,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        10,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 47,
+        "gercek": "Pitiriazis rubra pilaris",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 99,
+        "gercek": "Pitiriazis rubra pilaris",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 143,
+        "gercek": "Liken planus",
+        "tahmin": "Kronik dermatit"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 183,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      }
+    ],
+    "derinlik_etkisi": {
+      "2": 0.4348069873756373,
+      "3": 0.6240378133109543,
+      "4": 0.7958498930621694,
+      "5": 0.9235425014927638,
+      "6": 0.9286520712826407,
+      "7": 0.9235425014927638,
+      "8": 0.9280826352720281,
+      "10": 0.9280826352720281,
+      "sinirsiz": 0.9280826352720281
+    },
+    "ozellik_onemleri": {
+      "clubbing_rete_ridges": 0.31684313446165324,
+      "vacuolisation_damage_basal_layer": 0.23134437182176132,
+      "fibrosis_papillary_dermis": 0.18898779217670944,
+      "koebner_phenomenon": 0.12967232168717757,
+      "perifollicular_parakeratosis": 0.08729248574885627,
+      "disappearance_granular_layer": 0.02873358048423269,
+      "follicular_horn_plug": 0.017126313619609534
+    },
+    "agac_metni": "|--- clubbing_rete_ridges <= 0.50\n|   |--- vacuolisation_damage_basal_layer <= 0.50\n|   |   |--- fibrosis_papillary_dermis <= 0.50\n|   |   |   |--- koebner_phenomenon <= 0.50\n|   |   |   |   |--- perifollicular_parakeratosis <= 1.00\n|   |   |   |   |   |--- disappearance_granular_layer <= 0.50\n|   |   |   |   |   |   |--- class: 2\n|   |   |   |   |   |--- disappearance_granular_layer >  0.50\n|   |   |   |   |   |   |--- class: 4\n|   |   |   |   |--- perifollicular_parakeratosis >  1.00\n|   |   |   |   |   |--- class: 6\n|   |   |   |--- koebner_phenomenon >  0.50\n|   |   |   |   |--- class: 4\n|   |   |--- fibrosis_papillary_dermis >  0.50\n|   |   |   |--- class: 5\n|   |--- vacuolisation_damage_basal_layer >  0.50\n|   |   |--- class: 3\n|--- clubbing_rete_ridges >  0.50\n|   |--- follicular_horn_plug <= 0.50\n|   |   |--- fibrosis_papillary_dermis <= 1.50\n|   |   |   |--- class: 1\n|   |   |--- fibrosis_papillary_dermis >  1.50\n|   |   |   |--- class: 5\n|   |--- follicular_horn_plug >  0.50\n|   |   |--- class: 6\n"
+  },
+  "klinik": {
+    "ad": "Yalnız klinik özellikler",
+    "en_iyi_ayar": {
+      "criterion": "entropy",
+      "max_depth": 7,
+      "min_samples_leaf": 1
+    },
+    "derinlik": 7,
+    "yaprak_sayisi": 26,
+    "cv_f1_en_iyi": 0.8389441044443735,
+    "cv_dogruluk_ort": 0.8492109877264757,
+    "cv_dogruluk_std": 0.02076990318145192,
+    "egitim_dogruluk": 0.928082191780822,
+    "test_dogruluk": 0.8783783783783784,
+    "test_f1_macro": 0.8682193050614103,
+    "sinif_raporu": {
+      "Sedef": {
+        "precision": 0.9523809523809523,
+        "recall": 0.8695652173913043,
+        "f1-score": 0.9090909090909091,
+        "support": 23.0
+      },
+      "Seboreik dermatit": {
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1-score": 0.7692307692307693,
+        "support": 12.0
+      },
+      "Liken planus": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 15.0
+      },
+      "Pitiriazis rosea": {
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1-score": 0.8,
+        "support": 10.0
+      },
+      "Kronik dermatit": {
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1-score": 0.8421052631578947,
+        "support": 10.0
+      },
+      "Pitiriazis rubra pilaris": {
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1-score": 0.8888888888888888,
+        "support": 4.0
+      },
+      "accuracy": 0.8783783783783784,
+      "macro avg": {
+        "precision": 0.8592592592592593,
+        "recall": 0.8838164251207729,
+        "f1-score": 0.8682193050614103,
+        "support": 74.0
+      },
+      "weighted avg": {
+        "precision": 0.886014586014586,
+        "recall": 0.8783783783783784,
+        "f1-score": 0.8799522746891167,
+        "support": 74.0
+      }
+    },
+    "karisiklik_matrisi": [
+      [
+        20,
+        2,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        10,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        15,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        8,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        8,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "yanlislar": [
+      {
+        "hasta_no": 43,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Sedef"
+      },
+      {
+        "hasta_no": 121,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Pitiriazis rubra pilaris"
+      },
+      {
+        "hasta_no": 133,
+        "gercek": "Kronik dermatit",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 140,
+        "gercek": "Seboreik dermatit",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 141,
+        "gercek": "Sedef",
+        "tahmin": "Pitiriazis rosea"
+      },
+      {
+        "hasta_no": 182,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 183,
+        "gercek": "Sedef",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 271,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Seboreik dermatit"
+      },
+      {
+        "hasta_no": 328,
+        "gercek": "Pitiriazis rosea",
+        "tahmin": "Kronik dermatit"
+      }
+    ],
+    "derinlik_etkisi": {
+      "2": 0.36513930116505816,
+      "3": 0.6717341043509469,
+      "4": 0.8268635761442666,
+      "5": 0.8147412780056212,
+      "6": 0.8365410205474817,
+      "7": 0.8389441044443735,
+      "8": 0.8144445682288932,
+      "10": 0.8091643747243165,
+      "sinirsiz": 0.7983610104762034
+    },
+    "ozellik_onemleri": {
+      "polygonal_papules": 0.28927305395238945,
+      "knee_and_elbow_involvement": 0.22904513307171187,
+      "koebner_phenomenon": 0.14669454612786076,
+      "follicular_papules": 0.09860811079287983,
+      "scalp_involvement": 0.06538269210447606,
+      "scaling": 0.060463576617956795,
+      "itching": 0.056449908602310125,
+      "oral_mucosal_involvement": 0.024385105543009954,
+      "definite_borders": 0.02016437092234151,
+      "family_history": 0.006106905808470661,
+      "erythema": 0.0034265964565929445
+    },
+    "agac_metni": "|--- polygonal_papules <= 0.50\n|   |--- knee_and_elbow_involvement <= 0.50\n|   |   |--- koebner_phenomenon <= 0.50\n|   |   |   |--- scaling <= 1.50\n|   |   |   |   |--- itching <= 0.50\n|   |   |   |   |   |--- oral_mucosal_involvement <= 1.50\n|   |   |   |   |   |   |--- follicular_papules <= 0.50\n|   |   |   |   |   |   |   |--- class: 5\n|   |   |   |   |   |   |--- follicular_papules >  0.50\n|   |   |   |   |   |   |   |--- class: 2\n|   |   |   |   |   |--- oral_mucosal_involvement >  1.50\n|   |   |   |   |   |   |--- class: 3\n|   |   |   |   |--- itching >  0.50\n|   |   |   |   |   |--- itching <= 2.50\n|   |   |   |   |   |   |--- erythema <= 1.50\n|   |   |   |   |   |   |   |--- class: 5\n|   |   |   |   |   |   |--- erythema >  1.50\n|   |   |   |   |   |   |   |--- class: 5\n|   |   |   |   |   |--- itching >  2.50\n|   |   |   |   |   |   |--- class: 5\n|   |   |   |--- scaling >  1.50\n|   |   |   |   |--- scalp_involvement <= 0.50\n|   |   |   |   |   |--- follicular_papules <= 0.50\n|   |   |   |   |   |   |--- itching <= 1.50\n|   |   |   |   |   |   |   |--- class: 2\n|   |   |   |   |   |   |--- itching >  1.50\n|   |   |   |   |   |   |   |--- class: 2\n|   |   |   |   |   |--- follicular_papules >  0.50\n|   |   |   |   |   |   |--- itching <= 1.50\n|   |   |   |   |   |   |   |--- class: 6\n|   |   |   |   |   |   |--- itching >  1.50\n|   |   |   |   |   |   |   |--- class: 5\n|   |   |   |   |--- scalp_involvement >  0.50\n|   |   |   |   |   |--- definite_borders <= 1.50\n|   |   |   |   |   |   |--- family_history <= 0.50\n|   |   |   |   |   |   |   |--- class: 2\n|   |   |   |   |   |   |--- family_history >  0.50\n|   |   |   |   |   |   |   |--- class: 1\n|   |   |   |   |   |--- definite_borders >  1.50\n|   |   |   |   |   |   |--- class: 1\n|   |   |--- koebner_phenomenon >  0.50\n|   |   |   |--- scalp_involvement <= 0.50\n|   |   |   |   |--- oral_mucosal_involvement <= 0.50\n|   |   |   |   |   |--- itching <= 1.50\n|   |   |   |   |   |   |--- class: 4\n|   |   |   |   |   |--- itching >  1.50\n|   |   |   |   |   |   |--- definite_borders <= 1.50\n|   |   |   |   |   |   |   |--- class: 4\n|   |   |   |   |   |   |--- definite_borders >  1.50\n|   |   |   |   |   |   |   |--- class: 1\n|   |   |   |   |--- oral_mucosal_involvement >  0.50\n|   |   |   |   |   |--- class: 3\n|   |   |   |--- scalp_involvement >  0.50\n|   |   |   |   |--- class: 1\n|   |--- knee_and_elbow_involvement >  0.50\n|   |   |--- follicular_papules <= 0.50\n|   |   |   |--- knee_and_elbow_involvement <= 1.50\n|   |   |   |   |--- scalp_involvement <= 0.50\n|   |   |   |   |   |--- itching <= 0.50\n|   |   |   |   |   |   |--- class: 1\n|   |   |   |   |   |--- itching >  0.50\n|   |   |   |   |   |   |--- scaling <= 1.50\n|   |   |   |   |   |   |   |--- class: 5\n|   |   |   |   |   |   |--- scaling >  1.50\n|   |   |   |   |   |   |   |--- class: 2\n|   |   |   |   |--- scalp_involvement >  0.50\n|   |   |   |   |   |--- class: 1\n|   |   |   |--- knee_and_elbow_involvement >  1.50\n|   |   |   |   |--- class: 1\n|   |   |--- follicular_papules >  0.50\n|   |   |   |--- koebner_phenomenon <= 0.50\n|   |   |   |   |--- class: 6\n|   |   |   |--- koebner_phenomenon >  0.50\n|   |   |   |   |--- class: 1\n|--- polygonal_papules >  0.50\n|   |--- class: 3\n"
+  }
+}
